@@ -446,20 +446,14 @@ namespace VGMToolbox.auditing
             try
             {
                 string cacheDbPath = pRebuildSetsStruct.pDestinationDir + CACHE_DB_FILENAME;
-                using (FileStream cacheFileStream = new FileStream(cacheDbPath, FileMode.OpenOrCreate, FileAccess.ReadWrite))
-                {
-                    auditingUtil.ReadChecksumHashFromFile(cacheFileStream);
-                }
+                auditingUtil.ReadChecksumHashFromFile(cacheDbPath);
 
                 // Rebuild
                 this.rebuildSets(pRebuildSetsStruct, auditingUtil, 0, e);
 
                 // Finish rebuilding
-                using (FileStream cacheFileStream = new FileStream(cacheDbPath, FileMode.Open, FileAccess.ReadWrite))
-                {
-                    auditingUtil.WriteChecksumHashToFile(cacheFileStream);
-                    auditingUtil.WriteHaveMissLists(pRebuildSetsStruct.pDestinationDir);
-                }
+                auditingUtil.WriteChecksumHashToFile(cacheDbPath);
+                auditingUtil.WriteHaveMissLists(pRebuildSetsStruct.pDestinationDir);
             }
             catch (Exception ex)
             {
