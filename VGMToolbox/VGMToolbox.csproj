@@ -123,6 +123,7 @@
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
     <Compile Include="AppTheme.cs" />
+    <Compile Include="AppTheme.Native.cs" />
     <Compile Include="Form2.cs">
       <SubType>Form</SubType>
     </Compile>

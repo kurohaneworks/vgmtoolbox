@@ -6,7 +6,7 @@ using System.Windows.Forms;
 
 namespace VGMToolbox
 {
-    internal static class AppTheme
+    internal static partial class AppTheme
     {
         private static readonly Color Surface = Color.FromArgb(32, 32, 32);
         private static readonly Color Field = Color.FromArgb(48, 48, 48);
@@ -64,6 +64,7 @@ namespace VGMToolbox
                 grid.ColumnHeadersDefaultCellStyle.ForeColor = Text;
                 grid.RowHeadersDefaultCellStyle = grid.ColumnHeadersDefaultCellStyle.Clone();
             }
+            StyleNativeControl(control);
             var strip = control as ToolStrip;
             if (strip != null) StyleMenu(strip);
             if (control.ContextMenuStrip != null) StyleMenu(control.ContextMenuStrip);
