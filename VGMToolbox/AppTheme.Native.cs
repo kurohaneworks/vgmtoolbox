@@ -16,6 +16,9 @@ namespace VGMToolbox
         [DllImport("uxtheme.dll", CharSet = CharSet.Unicode)]
         private static extern int SetWindowTheme(IntPtr window, string appName, string idList);
 
+        [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+        private static extern IntPtr SendMessage(IntPtr window, int message, IntPtr wParam, IntPtr lParam);
+
         [DllImport("user32.dll")]
         private static extern bool GetComboBoxInfo(IntPtr window, ref ComboBoxInfo info);
 
@@ -48,6 +51,15 @@ namespace VGMToolbox
             var textBox = control as TextBox;
             if (control is ComboBox || (textBox != null && !textBox.Multiline))
                 new FieldWindow(control);
+
+            var list = control as ListView;
+            if (list != null && list.View == View.Details)
+            {
+                list.OwnerDraw = true;
+                list.DrawColumnHeader += PaintColumnHeader;
+                list.DrawItem += (sender, args) => args.DrawDefault = true;
+                list.DrawSubItem += (sender, args) => args.DrawDefault = true;
+            }
 
             var progress = control as ProgressBar;
             if (progress != null)
@@ -99,12 +111,37 @@ namespace VGMToolbox
             }
 
             SetWindowTheme(handle, "DarkMode_Explorer", null);
+            if (control is ListView)
+            {
+                // The separate header HWND paints the unused space after the last column.
+                const int LvmGetHeader = 0x101F;
+                IntPtr header = SendMessage(handle, LvmGetHeader, IntPtr.Zero, IntPtr.Zero);
+                if (header != IntPtr.Zero) SetWindowTheme(header, "DarkMode_ItemsView", null);
+            }
             if (control is ComboBox)
             {
                 var info = new ComboBoxInfo { Size = Marshal.SizeOf(typeof(ComboBoxInfo)) };
                 if (GetComboBoxInfo(handle, ref info) && info.List != IntPtr.Zero)
                     SetWindowTheme(info.List, "DarkMode_Explorer", null);
             }
+        }
+
+        private static void PaintColumnHeader(object sender, DrawListViewColumnHeaderEventArgs e)
+        {
+            var bounds = e.Bounds;
+            if (bounds.Width == 0) return;
+            bool hot = (e.State & (ListViewItemStates.Hot | ListViewItemStates.Selected)) != 0;
+            using (var brush = new SolidBrush(hot ? Highlight : Surface))
+                e.Graphics.FillRectangle(brush, bounds);
+            e.Graphics.DrawLine(Pens.DimGray, bounds.Right - 1, bounds.Top, bounds.Right - 1, bounds.Bottom - 1);
+
+            bounds.Inflate(-(int)Math.Round(4 * e.Graphics.DpiX / 96), 0);
+            if (bounds.Width <= 0) return;
+            var flags = TextFormatFlags.SingleLine | TextFormatFlags.VerticalCenter |
+                TextFormatFlags.EndEllipsis | TextFormatFlags.NoPrefix;
+            if (e.Header.TextAlign == HorizontalAlignment.Right) flags |= TextFormatFlags.Right;
+            if (e.Header.TextAlign == HorizontalAlignment.Center) flags |= TextFormatFlags.HorizontalCenter;
+            TextRenderer.DrawText(e.Graphics, e.Header.Text, e.Font, bounds, Text, flags);
         }
 
         // WinForms paints disabled captions in system colors regardless of ForeColor.
