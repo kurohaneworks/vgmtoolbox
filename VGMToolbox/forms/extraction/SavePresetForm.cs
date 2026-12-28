@@ -20,6 +20,7 @@ namespace VGMToolbox.forms.extraction
         public SavePresetForm(ISerializablePreset preset)
         {
             InitializeComponent();
+            AppTheme.Apply(this);
 
             this.template = preset;
         }

@@ -10,7 +10,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>vgmtutil</RootNamespace>
     <AssemblyName>vgmtutil</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <FileUpgradeFlags>
     </FileUpgradeFlags>
@@ -92,7 +92,11 @@
     <Compile Include="VGMToolbox\util\ParseFile.cs" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="lib\7z.dll">
+    <Content Include="lib\7z.dll" Condition="'$(Platform)' != 'x64'">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\native-x64\7z.dll" Condition="'$(Platform)' == 'x64'">
+      <Link>lib\7z.dll</Link>
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
     <Content Include="lib\Ionic.Zip.Debug.dll" />
@@ -113,6 +117,7 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <Import Project="..\x64.props" />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.

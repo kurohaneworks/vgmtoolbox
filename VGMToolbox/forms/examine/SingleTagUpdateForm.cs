@@ -17,6 +17,7 @@ namespace VGMToolbox.forms.examine
             nodeTagInfo = pNts;
             
             InitializeComponent();
+            AppTheme.Apply(this);
 
             loadCurrentTagInformation();
         }
