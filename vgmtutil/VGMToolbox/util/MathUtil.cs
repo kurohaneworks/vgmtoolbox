@@ -6,21 +6,16 @@ namespace VGMToolbox.util
     {
         public static string Evaluate(string expression)
         {
-            object results = null;
-            string outputValue;
+            if (String.IsNullOrWhiteSpace(expression)) return "0";
 
             try
             {
-                results = JSUtil.Util.Eval(expression);
-                outputValue = Convert.ToString((long)Convert.ToUInt64(results), 10);
+                // Preserve midpoint-to-even rounding and the legacy signed output.
+                ulong value = OffsetExpression.Evaluate(expression);
+                return Convert.ToString(unchecked((long)value), 10);
             }
-            //catch (Exception ex)
-            catch (Exception)
-            {
-                outputValue = null;
-            }
-
-            return outputValue;
+            catch (FormatException) { return null; }
+            catch (OverflowException) { return null; }
         }
 
         public static long RoundUpToByteAlignment(long valueToRound, long byteAlignment)
