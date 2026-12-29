@@ -1,14 +1,12 @@
 ﻿using System;
 using System.Collections;
+using System.Collections.Generic;
 using System.IO;
-using System.Runtime.Serialization.Formatters.Binary;
 using System.Security.Cryptography;
 using System.Text;
 using System.Xml.Serialization;
 
 using ICSharpCode.SharpZipLib.Checksums;
-using ICSharpCode.SharpZipLib.Zip.Compression;
-using ICSharpCode.SharpZipLib.Zip.Compression.Streams;
 
 using VGMToolbox.format;
 using VGMToolbox.format.auditing;
@@ -34,7 +32,7 @@ namespace VGMToolbox.auditing
         private Hashtable haveList = new Hashtable();   // Stores list of present files
         private Hashtable missList = new Hashtable();   // Stores list of missing files
         private datafile datafile;                      // Datafile used for building lists
-        private ArrayList checksumCache = new ArrayList();
+        private HashSet<string> checksumCache = new HashSet<string>();
         private Hashtable checksumHash = new Hashtable();
         private ArrayList unknownFiles = new ArrayList();
 
@@ -52,7 +50,6 @@ namespace VGMToolbox.auditing
             datafile = pDatafile;
             checksumHash = this.BuildChecksumHash();
             HasVgmtSizeFlag = false;            
-            // this.addCachedChecksumsToHash();
         }
         
         # endregion
@@ -357,35 +354,19 @@ namespace VGMToolbox.auditing
 
         public void AddChecksumToCache(string pChecksum)
         {
-            if (pChecksum != String.Empty && !checksumCache.Contains(pChecksum))
-            {
-                checksumCache.Add(pChecksum);
-            }        
+            if (!String.IsNullOrEmpty(pChecksum)) checksumCache.Add(pChecksum);
         }
 
-        public void ReadChecksumHashFromFile(FileStream pFileStream)
+        public void ReadChecksumHashFromFile(string path)
         {
-            if (pFileStream.Length > 0)
-            {
-                pFileStream.Seek(0, SeekOrigin.Begin);
-                using (InflaterInputStream inflaterInputStream = new InflaterInputStream(pFileStream, new Inflater()))
-                {
-                    BinaryFormatter b = new BinaryFormatter();
-                    checksumCache = new ArrayList((string[])b.Deserialize(inflaterInputStream));
-                }
-            }
+            checksumCache = ChecksumCache.Load(path);
         }
 
-        public void WriteChecksumHashToFile(FileStream pFileStream)
+        public void WriteChecksumHashToFile(string path)
         {
-            pFileStream.Seek(0, SeekOrigin.Begin);
-            using (DeflaterOutputStream deflaterOutputStream = new DeflaterOutputStream(pFileStream, new Deflater(Deflater.BEST_COMPRESSION)))
-            {
-                BinaryFormatter b = new BinaryFormatter();
-                b.Serialize(deflaterOutputStream, (string[])checksumCache.ToArray(typeof(string)));
-            }
+            ChecksumCache.Save(path, checksumCache);
         }
-        
+
         # endregion
 
         #region STATIC METHODS

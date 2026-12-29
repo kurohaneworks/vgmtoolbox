@@ -8,8 +8,6 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 using System;
-using System.IO;
-using System.Runtime.Serialization.Formatters.Binary;
 
 using VGMToolbox.util;
 // 
@@ -99,17 +97,6 @@ namespace VGMToolbox.format.auditing
             }
         }
 
-        public datafile DeepCopy()
-        {
-            BinaryFormatter BF = new BinaryFormatter();
-            MemoryStream memStream = new MemoryStream();
-
-            BF.Serialize(memStream, this);
-            memStream.Flush();
-            memStream.Position = 0;
-
-            return (datafile)BF.Deserialize(memStream);
-        }
     }
 
     /// <remarks/>
@@ -966,17 +953,6 @@ namespace VGMToolbox.format.auditing
             }
         }
 
-        public game DeepCopy()
-        {
-            BinaryFormatter BF = new BinaryFormatter();
-            MemoryStream memStream = new MemoryStream();
-
-            BF.Serialize(memStream, this);
-            memStream.Flush();
-            memStream.Position = 0;
-
-            return (game)BF.Deserialize(memStream);
-        }
 
         public bool Equals(game g)
         {
@@ -1349,17 +1325,6 @@ namespace VGMToolbox.format.auditing
             }
         }
 
-        public rom DeepCopy()
-        {
-            BinaryFormatter BF = new BinaryFormatter();
-            MemoryStream memStream = new MemoryStream();
-
-            BF.Serialize(memStream, this);
-            memStream.Flush();
-            memStream.Position = 0;
-
-            return (rom)BF.Deserialize(memStream);
-        }
         
         public bool Equals(rom r)
         {
@@ -1554,17 +1519,6 @@ namespace VGMToolbox.format.auditing
             }
         }
 
-        public disk DeepCopy()
-        {
-            BinaryFormatter BF = new BinaryFormatter();
-            MemoryStream memStream = new MemoryStream();
-
-            BF.Serialize(memStream, this);
-            memStream.Flush();
-            memStream.Position = 0;
-
-            return (disk)BF.Deserialize(memStream);
-        }
     }
 
     /// <remarks/>

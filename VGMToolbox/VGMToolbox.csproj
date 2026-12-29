@@ -83,6 +83,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="auditing\AuditingUtil.cs" />
+    <Compile Include="auditing\ChecksumCache.cs" />
     <Compile Include="auditing\DatafileCheckerWorker.cs">
       <SubType>Component</SubType>
     </Compile>
