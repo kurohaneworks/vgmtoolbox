@@ -39,6 +39,7 @@ namespace VGMToolbox
         public Form1()
         {
             InitializeComponent();
+            AppTheme.Apply(this);
             
             // Show Splash
             //Thread th = new Thread(new ThreadStart(DoSplash));

@@ -26,6 +26,7 @@ namespace VGMToolbox.forms.examine
             this.nodeTagInfo = pNts;
             
             InitializeComponent();
+            AppTheme.Apply(this);
 
             this.grpSetTags.Text = ConfigurationManager.AppSettings["Form_VgmTagEditor_GrpSetTags"];
             this.lblGameEn.Text = ConfigurationManager.AppSettings["Form_VgmTagEditor_LblGameEn"];

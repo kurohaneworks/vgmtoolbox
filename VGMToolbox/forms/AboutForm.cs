@@ -13,6 +13,7 @@ namespace VGMToolbox.forms
         public AboutForm()
         {
             InitializeComponent();
+            AppTheme.Apply(this);
 
             this.linkLabelHomePage.Links.Add(0, this.linkLabelHomePage.Text.Length, "http://sourceforge.net/projects/vgmtoolbox/");
             this.linkLabelSupport.Links.Add(0, this.linkLabelSupport.Text.Length, "http://hcs64.com/mboard/forum.php?showthread=22580");

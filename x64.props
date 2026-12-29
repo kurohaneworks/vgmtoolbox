@@ -1,0 +1,15 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Platform)' == 'x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\$(Configuration)\</OutputPath>
+    <DebugSymbols Condition="'$(Configuration)' == 'Debug'">true</DebugSymbols>
+    <DebugType Condition="'$(Configuration)' == 'Debug'">full</DebugType>
+    <DefineConstants Condition="'$(Configuration)' == 'Debug'">DEBUG;TRACE</DefineConstants>
+    <Optimize Condition="'$(Configuration)' == 'Release'">true</Optimize>
+    <DefineConstants Condition="'$(Configuration)' == 'Release'">TRACE</DefineConstants>
+    <NativeDir>$(MSBuildThisFileDirectory)native-x64\</NativeDir>
+  </PropertyGroup>
+  <Target Name="CheckNativeLibraries" BeforeTargets="ResolveReferences" Condition="'$(Platform)' == 'x64'">
+    <Error Condition="!Exists('$(NativeDir)System.Data.SQLite.dll') Or !Exists('$(NativeDir)SQLite.Interop.dll') Or !Exists('$(NativeDir)7z.dll') Or !Exists('$(NativeDir)bass.dll') Or !Exists('$(NativeDir)bassmidi.dll')" Text="Run Restore-X64.ps1 in the solution directory first." />
+  </Target>
+</Project>

@@ -27,11 +27,28 @@ namespace VGMToolbox
 
             this.Text = ConfigurationManager.AppSettings["VersionString"];
 
-            // add empty form
-            ZZZ_NotYetImplemented zzz_NotYetImplemented = new ZZZ_NotYetImplemented();
-            this.splitContainer1.Panel2.Controls.Add(zzz_NotYetImplemented);
-
+            // Keep each tool at its design size when the right pane is too small.
+            var pane = splitContainer1.Panel2;
+            pane.AutoScroll = true;
+            pane.ControlAdded += delegate(object sender, ControlEventArgs args)
+            {
+                var tool = args.Control as Form;
+                if (tool == null) return;
+                tool.Dock = DockStyle.None;
+                tool.MinimumSize = tool.Size;
+                tool.Anchor = AnchorStyles.Top | AnchorStyles.Left;
+            };
+            pane.ClientSizeChanged += delegate
+            {
+                foreach (Control tool in pane.Controls)
+                    if (tool.Visible) tool.Size = pane.ClientSize;
+            };
+            pane.Controls.Add(new ZZZ_NotYetImplemented());
             buildMenuNodes();
+            AppTheme.Apply(this);
+            var workArea = Screen.FromControl(this).WorkingArea;
+            if (Width > workArea.Width || Height > workArea.Height)
+                WindowState = FormWindowState.Maximized;
         }
 
         private void buildMenuNodes()
@@ -1349,25 +1366,23 @@ namespace VGMToolbox
         }
 
         private void showForm(Control.ControlCollection pControls, string pFormClass)
-        {            
-            foreach (Control ctrl in pControls)
+        {
+            Control selected = null;
+            foreach (Control tool in pControls)
             {
-                if ((ctrl is Form)&& (!String.IsNullOrEmpty(ctrl.Name)))
-                {
-                    if ((!String.IsNullOrEmpty(pFormClass)) && (pFormClass.Equals(ctrl.Name)))
-                    {
-                        ctrl.Show();
-                        ctrl.Visible = true;
-                        ctrl.BringToFront();
-                    }
-                    else
-                    {
-                        ctrl.Visible = false;
-                    }
-                }
+                if (tool.Name == pFormClass)
+                    selected = tool;
+                else
+                    tool.Hide();
+            }
 
-                // showForm(ctrl.Controls, pFormClass);
-            }        
+            if (selected == null) return;
+            var pane = splitContainer1.Panel2;
+            pane.AutoScrollPosition = Point.Empty;
+            selected.Location = Point.Empty;
+            selected.Size = pane.ClientSize;
+            selected.Show();
+            selected.BringToFront();
         }
 
         private void tvMenuTree_AfterSelect(object sender, TreeViewEventArgs e)

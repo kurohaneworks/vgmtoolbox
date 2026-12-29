@@ -18,6 +18,7 @@ namespace VGMToolbox.forms.examine
             nodeTagInfo = pNts;
             
             InitializeComponent();
+            AppTheme.Apply(this);
 
             this.Text =
                 ConfigurationManager.AppSettings["Form_EmbeddedTags_WindowTitle"];

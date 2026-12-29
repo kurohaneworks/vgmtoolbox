@@ -204,7 +204,7 @@
             this.Controls.Add(this.tbOutput);
             this.Controls.Add(this.pnlLabels);
             this.Controls.Add(this.statusStrip1);
-            this.Font = new System.Drawing.Font("Meiryo UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "AVgmtForm";
             this.Padding = new System.Windows.Forms.Padding(0, 3, 0, 0);

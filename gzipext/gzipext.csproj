@@ -10,7 +10,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>gzipext</RootNamespace>
     <AssemblyName>gzipext</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <FileUpgradeFlags>
     </FileUpgradeFlags>
@@ -53,9 +53,16 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
-    <Reference Include="System.Data.SQLite">
+    <Reference Include="System.Data.SQLite" Condition="'$(Platform)' != 'x64'">
       <HintPath>..\dbutil\3rd\System.Data.SQLite.DLL</HintPath>
     </Reference>
+    <Reference Include="System.Data.SQLite" Condition="'$(Platform)' == 'x64'">
+      <HintPath>..\native-x64\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Content Include="..\native-x64\SQLite.Interop.dll" Condition="'$(Platform)' == 'x64'">
+      <Link>x64\SQLite.Interop.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Program.cs" />
@@ -70,6 +77,7 @@
       <Name>vgmtutil</Name>
     </ProjectReference>
   </ItemGroup>
+  <Import Project="..\x64.props" />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
