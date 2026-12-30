@@ -118,7 +118,7 @@
             // 
             // tbOffset
             // 
-            this.tbOffset.Location = new System.Drawing.Point(201, 18);
+            this.tbOffset.Location = new System.Drawing.Point(215, 18);
             this.tbOffset.Name = "tbOffset";
             this.tbOffset.Size = new System.Drawing.Size(78, 20);
             this.tbOffset.TabIndex = 6;

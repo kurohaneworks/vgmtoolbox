@@ -362,8 +362,9 @@
             // label23
             // 
             this.label23.AutoSize = true;
+            this.label23.MaximumSize = new System.Drawing.Size(188, 0);
             this.label23.ForeColor = System.Drawing.Color.Red;
-            this.label23.Location = new System.Drawing.Point(-3, 119);
+            this.label23.Location = new System.Drawing.Point(6, 90);
             this.label23.Name = "label23";
             this.label23.Size = new System.Drawing.Size(253, 15);
             this.label23.TabIndex = 1;
@@ -391,9 +392,9 @@
             this.grpDatCreator_Header.Controls.Add(this.tbDatCreator_Description);
             this.grpDatCreator_Header.Controls.Add(this.lblDatCreator_HeaderName);
             this.grpDatCreator_Header.Controls.Add(this.tbDatCreator_Name);
-            this.grpDatCreator_Header.Location = new System.Drawing.Point(3, 11);
+            this.grpDatCreator_Header.Location = new System.Drawing.Point(3, 4);
             this.grpDatCreator_Header.Name = "grpDatCreator_Header";
-            this.grpDatCreator_Header.Size = new System.Drawing.Size(472, 140);
+            this.grpDatCreator_Header.Size = new System.Drawing.Size(472, 147);
             this.grpDatCreator_Header.TabIndex = 1;
             this.grpDatCreator_Header.TabStop = false;
             this.grpDatCreator_Header.Text = "Header Information";
@@ -401,7 +402,7 @@
             // lblDatCreator_HeaderUrl
             // 
             this.lblDatCreator_HeaderUrl.AutoSize = true;
-            this.lblDatCreator_HeaderUrl.Location = new System.Drawing.Point(232, 116);
+            this.lblDatCreator_HeaderUrl.Location = new System.Drawing.Point(232, 121);
             this.lblDatCreator_HeaderUrl.Name = "lblDatCreator_HeaderUrl";
             this.lblDatCreator_HeaderUrl.Size = new System.Drawing.Size(31, 15);
             this.lblDatCreator_HeaderUrl.TabIndex = 19;
@@ -409,15 +410,15 @@
             // 
             // tbDatCreator_Url
             // 
-            this.tbDatCreator_Url.Location = new System.Drawing.Point(294, 112);
+            this.tbDatCreator_Url.Location = new System.Drawing.Point(308, 117);
             this.tbDatCreator_Url.Name = "tbDatCreator_Url";
-            this.tbDatCreator_Url.Size = new System.Drawing.Size(163, 23);
+            this.tbDatCreator_Url.Size = new System.Drawing.Size(156, 23);
             this.tbDatCreator_Url.TabIndex = 18;
             // 
             // lblDatCreator_HeaderHomepage
             // 
             this.lblDatCreator_HeaderHomepage.AutoSize = true;
-            this.lblDatCreator_HeaderHomepage.Location = new System.Drawing.Point(232, 92);
+            this.lblDatCreator_HeaderHomepage.Location = new System.Drawing.Point(232, 96);
             this.lblDatCreator_HeaderHomepage.Name = "lblDatCreator_HeaderHomepage";
             this.lblDatCreator_HeaderHomepage.Size = new System.Drawing.Size(70, 15);
             this.lblDatCreator_HeaderHomepage.TabIndex = 17;
@@ -425,15 +426,15 @@
             // 
             // tbDatCreator_Homepage
             // 
-            this.tbDatCreator_Homepage.Location = new System.Drawing.Point(294, 88);
+            this.tbDatCreator_Homepage.Location = new System.Drawing.Point(308, 92);
             this.tbDatCreator_Homepage.Name = "tbDatCreator_Homepage";
-            this.tbDatCreator_Homepage.Size = new System.Drawing.Size(163, 23);
+            this.tbDatCreator_Homepage.Size = new System.Drawing.Size(156, 23);
             this.tbDatCreator_Homepage.TabIndex = 16;
             // 
             // lblDatCreator_HeaderEmail
             // 
             this.lblDatCreator_HeaderEmail.AutoSize = true;
-            this.lblDatCreator_HeaderEmail.Location = new System.Drawing.Point(232, 68);
+            this.lblDatCreator_HeaderEmail.Location = new System.Drawing.Point(232, 71);
             this.lblDatCreator_HeaderEmail.Name = "lblDatCreator_HeaderEmail";
             this.lblDatCreator_HeaderEmail.Size = new System.Drawing.Size(37, 15);
             this.lblDatCreator_HeaderEmail.TabIndex = 15;
@@ -441,15 +442,15 @@
             // 
             // tbDatCreator_Email
             // 
-            this.tbDatCreator_Email.Location = new System.Drawing.Point(294, 64);
+            this.tbDatCreator_Email.Location = new System.Drawing.Point(308, 67);
             this.tbDatCreator_Email.Name = "tbDatCreator_Email";
-            this.tbDatCreator_Email.Size = new System.Drawing.Size(163, 23);
+            this.tbDatCreator_Email.Size = new System.Drawing.Size(156, 23);
             this.tbDatCreator_Email.TabIndex = 14;
             // 
             // lblDatCreator_HeaderDate
             // 
             this.lblDatCreator_HeaderDate.AutoSize = true;
-            this.lblDatCreator_HeaderDate.Location = new System.Drawing.Point(232, 44);
+            this.lblDatCreator_HeaderDate.Location = new System.Drawing.Point(232, 46);
             this.lblDatCreator_HeaderDate.Name = "lblDatCreator_HeaderDate";
             this.lblDatCreator_HeaderDate.Size = new System.Drawing.Size(35, 15);
             this.lblDatCreator_HeaderDate.TabIndex = 13;
@@ -457,9 +458,9 @@
             // 
             // tbDatCreator_Date
             // 
-            this.tbDatCreator_Date.Location = new System.Drawing.Point(294, 40);
+            this.tbDatCreator_Date.Location = new System.Drawing.Point(308, 42);
             this.tbDatCreator_Date.Name = "tbDatCreator_Date";
-            this.tbDatCreator_Date.Size = new System.Drawing.Size(163, 23);
+            this.tbDatCreator_Date.Size = new System.Drawing.Size(156, 23);
             this.tbDatCreator_Date.TabIndex = 12;
             // 
             // lblDatCreator_HeaderCategory
@@ -473,15 +474,15 @@
             // 
             // tbDatCreator_Category
             // 
-            this.tbDatCreator_Category.Location = new System.Drawing.Point(294, 17);
+            this.tbDatCreator_Category.Location = new System.Drawing.Point(308, 17);
             this.tbDatCreator_Category.Name = "tbDatCreator_Category";
-            this.tbDatCreator_Category.Size = new System.Drawing.Size(163, 23);
+            this.tbDatCreator_Category.Size = new System.Drawing.Size(156, 23);
             this.tbDatCreator_Category.TabIndex = 10;
             // 
             // lblDatCreator_HeaderComment
             // 
             this.lblDatCreator_HeaderComment.AutoSize = true;
-            this.lblDatCreator_HeaderComment.Location = new System.Drawing.Point(3, 116);
+            this.lblDatCreator_HeaderComment.Location = new System.Drawing.Point(3, 121);
             this.lblDatCreator_HeaderComment.Name = "lblDatCreator_HeaderComment";
             this.lblDatCreator_HeaderComment.Size = new System.Drawing.Size(65, 15);
             this.lblDatCreator_HeaderComment.TabIndex = 9;
@@ -489,15 +490,15 @@
             // 
             // tbDatCreator_Comment
             // 
-            this.tbDatCreator_Comment.Location = new System.Drawing.Point(65, 113);
+            this.tbDatCreator_Comment.Location = new System.Drawing.Point(82, 117);
             this.tbDatCreator_Comment.Name = "tbDatCreator_Comment";
-            this.tbDatCreator_Comment.Size = new System.Drawing.Size(163, 23);
+            this.tbDatCreator_Comment.Size = new System.Drawing.Size(144, 23);
             this.tbDatCreator_Comment.TabIndex = 8;
             // 
             // lblDatCreator_HeaderAuthor
             // 
             this.lblDatCreator_HeaderAuthor.AutoSize = true;
-            this.lblDatCreator_HeaderAuthor.Location = new System.Drawing.Point(3, 92);
+            this.lblDatCreator_HeaderAuthor.Location = new System.Drawing.Point(3, 96);
             this.lblDatCreator_HeaderAuthor.Name = "lblDatCreator_HeaderAuthor";
             this.lblDatCreator_HeaderAuthor.Size = new System.Drawing.Size(46, 15);
             this.lblDatCreator_HeaderAuthor.TabIndex = 7;
@@ -505,15 +506,15 @@
             // 
             // tbDatCreator_Author
             // 
-            this.tbDatCreator_Author.Location = new System.Drawing.Point(65, 88);
+            this.tbDatCreator_Author.Location = new System.Drawing.Point(82, 92);
             this.tbDatCreator_Author.Name = "tbDatCreator_Author";
-            this.tbDatCreator_Author.Size = new System.Drawing.Size(163, 23);
+            this.tbDatCreator_Author.Size = new System.Drawing.Size(144, 23);
             this.tbDatCreator_Author.TabIndex = 6;
             // 
             // lblDatCreator_HeaderVersion
             // 
             this.lblDatCreator_HeaderVersion.AutoSize = true;
-            this.lblDatCreator_HeaderVersion.Location = new System.Drawing.Point(3, 68);
+            this.lblDatCreator_HeaderVersion.Location = new System.Drawing.Point(3, 71);
             this.lblDatCreator_HeaderVersion.Name = "lblDatCreator_HeaderVersion";
             this.lblDatCreator_HeaderVersion.Size = new System.Drawing.Size(49, 15);
             this.lblDatCreator_HeaderVersion.TabIndex = 5;
@@ -521,15 +522,15 @@
             // 
             // tbDatCreator_Version
             // 
-            this.tbDatCreator_Version.Location = new System.Drawing.Point(65, 64);
+            this.tbDatCreator_Version.Location = new System.Drawing.Point(82, 67);
             this.tbDatCreator_Version.Name = "tbDatCreator_Version";
-            this.tbDatCreator_Version.Size = new System.Drawing.Size(163, 23);
+            this.tbDatCreator_Version.Size = new System.Drawing.Size(144, 23);
             this.tbDatCreator_Version.TabIndex = 4;
             // 
             // lblDatCreator_HeaderDescription
             // 
             this.lblDatCreator_HeaderDescription.AutoSize = true;
-            this.lblDatCreator_HeaderDescription.Location = new System.Drawing.Point(3, 44);
+            this.lblDatCreator_HeaderDescription.Location = new System.Drawing.Point(3, 46);
             this.lblDatCreator_HeaderDescription.Name = "lblDatCreator_HeaderDescription";
             this.lblDatCreator_HeaderDescription.Size = new System.Drawing.Size(72, 15);
             this.lblDatCreator_HeaderDescription.TabIndex = 3;
@@ -537,9 +538,9 @@
             // 
             // tbDatCreator_Description
             // 
-            this.tbDatCreator_Description.Location = new System.Drawing.Point(65, 40);
+            this.tbDatCreator_Description.Location = new System.Drawing.Point(82, 42);
             this.tbDatCreator_Description.Name = "tbDatCreator_Description";
-            this.tbDatCreator_Description.Size = new System.Drawing.Size(163, 23);
+            this.tbDatCreator_Description.Size = new System.Drawing.Size(144, 23);
             this.tbDatCreator_Description.TabIndex = 2;
             // 
             // lblDatCreator_HeaderName
@@ -553,9 +554,9 @@
             // 
             // tbDatCreator_Name
             // 
-            this.tbDatCreator_Name.Location = new System.Drawing.Point(65, 17);
+            this.tbDatCreator_Name.Location = new System.Drawing.Point(82, 17);
             this.tbDatCreator_Name.Name = "tbDatCreator_Name";
-            this.tbDatCreator_Name.Size = new System.Drawing.Size(163, 23);
+            this.tbDatCreator_Name.Size = new System.Drawing.Size(144, 23);
             this.tbDatCreator_Name.TabIndex = 0;
             // 
             // btnDatCreator_BuildDat
@@ -619,7 +620,7 @@
             // cbRebuilder_ScanOnly
             // 
             this.cbRebuilder_ScanOnly.AutoSize = true;
-            this.cbRebuilder_ScanOnly.Location = new System.Drawing.Point(6, 56);
+            this.cbRebuilder_ScanOnly.Location = new System.Drawing.Point(6, 58);
             this.cbRebuilder_ScanOnly.Name = "cbRebuilder_ScanOnly";
             this.cbRebuilder_ScanOnly.Size = new System.Drawing.Size(257, 19);
             this.cbRebuilder_ScanOnly.TabIndex = 4;
@@ -630,7 +631,7 @@
             // cbRebuilder_CompressOutput
             // 
             this.cbRebuilder_CompressOutput.AutoSize = true;
-            this.cbRebuilder_CompressOutput.Location = new System.Drawing.Point(191, 17);
+            this.cbRebuilder_CompressOutput.Location = new System.Drawing.Point(191, 16);
             this.cbRebuilder_CompressOutput.Name = "cbRebuilder_CompressOutput";
             this.cbRebuilder_CompressOutput.Size = new System.Drawing.Size(128, 19);
             this.cbRebuilder_CompressOutput.TabIndex = 3;
@@ -652,7 +653,7 @@
             // cbRebuilder_RemoveSource
             // 
             this.cbRebuilder_RemoveSource.AutoSize = true;
-            this.cbRebuilder_RemoveSource.Location = new System.Drawing.Point(6, 19);
+            this.cbRebuilder_RemoveSource.Location = new System.Drawing.Point(6, 16);
             this.cbRebuilder_RemoveSource.Name = "cbRebuilder_RemoveSource";
             this.cbRebuilder_RemoveSource.Size = new System.Drawing.Size(162, 19);
             this.cbRebuilder_RemoveSource.TabIndex = 0;
@@ -724,7 +725,7 @@
             // 
             // btnRebuilder_BrowseDestinationDir
             // 
-            this.btnRebuilder_BrowseDestinationDir.Location = new System.Drawing.Point(580, 32);
+            this.btnRebuilder_BrowseDestinationDir.Location = new System.Drawing.Point(580, 36);
             this.btnRebuilder_BrowseDestinationDir.Name = "btnRebuilder_BrowseDestinationDir";
             this.btnRebuilder_BrowseDestinationDir.Size = new System.Drawing.Size(28, 20);
             this.btnRebuilder_BrowseDestinationDir.TabIndex = 4;
@@ -734,7 +735,7 @@
             // 
             // btnRebuilder_BrowseSourceDir
             // 
-            this.btnRebuilder_BrowseSourceDir.Location = new System.Drawing.Point(270, 32);
+            this.btnRebuilder_BrowseSourceDir.Location = new System.Drawing.Point(270, 36);
             this.btnRebuilder_BrowseSourceDir.Name = "btnRebuilder_BrowseSourceDir";
             this.btnRebuilder_BrowseSourceDir.Size = new System.Drawing.Size(28, 20);
             this.btnRebuilder_BrowseSourceDir.TabIndex = 3;
@@ -744,7 +745,7 @@
             // 
             // tbRebuilder_DestinationDir
             // 
-            this.tbRebuilder_DestinationDir.Location = new System.Drawing.Point(315, 32);
+            this.tbRebuilder_DestinationDir.Location = new System.Drawing.Point(315, 36);
             this.tbRebuilder_DestinationDir.Name = "tbRebuilder_DestinationDir";
             this.tbRebuilder_DestinationDir.Size = new System.Drawing.Size(259, 23);
             this.tbRebuilder_DestinationDir.TabIndex = 2;
@@ -760,7 +761,7 @@
             // 
             // tbRebuilder_SourceDir
             // 
-            this.tbRebuilder_SourceDir.Location = new System.Drawing.Point(6, 32);
+            this.tbRebuilder_SourceDir.Location = new System.Drawing.Point(6, 36);
             this.tbRebuilder_SourceDir.Name = "tbRebuilder_SourceDir";
             this.tbRebuilder_SourceDir.Size = new System.Drawing.Size(259, 23);
             this.tbRebuilder_SourceDir.TabIndex = 0;
@@ -832,7 +833,7 @@
             // 
             // tbDatafileChecker_BrowseDestination
             // 
-            this.tbDatafileChecker_BrowseDestination.Location = new System.Drawing.Point(580, 32);
+            this.tbDatafileChecker_BrowseDestination.Location = new System.Drawing.Point(580, 36);
             this.tbDatafileChecker_BrowseDestination.Name = "tbDatafileChecker_BrowseDestination";
             this.tbDatafileChecker_BrowseDestination.Size = new System.Drawing.Size(28, 20);
             this.tbDatafileChecker_BrowseDestination.TabIndex = 3;
@@ -842,7 +843,7 @@
             // 
             // tbDatafileChecker_BrowseSource
             // 
-            this.tbDatafileChecker_BrowseSource.Location = new System.Drawing.Point(270, 32);
+            this.tbDatafileChecker_BrowseSource.Location = new System.Drawing.Point(270, 36);
             this.tbDatafileChecker_BrowseSource.Name = "tbDatafileChecker_BrowseSource";
             this.tbDatafileChecker_BrowseSource.Size = new System.Drawing.Size(28, 20);
             this.tbDatafileChecker_BrowseSource.TabIndex = 1;
@@ -852,14 +853,14 @@
             // 
             // tbDatafileChecker_OutputPath
             // 
-            this.tbDatafileChecker_OutputPath.Location = new System.Drawing.Point(315, 32);
+            this.tbDatafileChecker_OutputPath.Location = new System.Drawing.Point(315, 36);
             this.tbDatafileChecker_OutputPath.Name = "tbDatafileChecker_OutputPath";
             this.tbDatafileChecker_OutputPath.Size = new System.Drawing.Size(259, 23);
             this.tbDatafileChecker_OutputPath.TabIndex = 2;
             // 
             // tbDatafileChecker_SourceFile
             // 
-            this.tbDatafileChecker_SourceFile.Location = new System.Drawing.Point(6, 32);
+            this.tbDatafileChecker_SourceFile.Location = new System.Drawing.Point(6, 36);
             this.tbDatafileChecker_SourceFile.Name = "tbDatafileChecker_SourceFile";
             this.tbDatafileChecker_SourceFile.Size = new System.Drawing.Size(259, 23);
             this.tbDatafileChecker_SourceFile.TabIndex = 0;
@@ -962,7 +963,7 @@
             // tbXsfSource
             // 
             this.tbXsfSource.AllowDrop = true;
-            this.tbXsfSource.Location = new System.Drawing.Point(9, 33);
+            this.tbXsfSource.Location = new System.Drawing.Point(9, 36);
             this.tbXsfSource.Name = "tbXsfSource";
             this.tbXsfSource.Size = new System.Drawing.Size(209, 23);
             this.tbXsfSource.TabIndex = 2;
@@ -1030,7 +1031,7 @@
             // tbMdxSourceFolder
             // 
             this.tbMdxSourceFolder.AllowDrop = true;
-            this.tbMdxSourceFolder.Location = new System.Drawing.Point(9, 33);
+            this.tbMdxSourceFolder.Location = new System.Drawing.Point(9, 36);
             this.tbMdxSourceFolder.Name = "tbMdxSourceFolder";
             this.tbMdxSourceFolder.Size = new System.Drawing.Size(209, 23);
             this.tbMdxSourceFolder.TabIndex = 1;
@@ -1135,7 +1136,7 @@
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(3, 108);
+            this.label7.Location = new System.Drawing.Point(3, 114);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(649, 15);
             this.label7.TabIndex = 15;
@@ -1144,7 +1145,7 @@
             // 
             // btnHoot_AddInfo
             // 
-            this.btnHoot_AddInfo.Location = new System.Drawing.Point(594, 119);
+            this.btnHoot_AddInfo.Location = new System.Drawing.Point(594, 76);
             this.btnHoot_AddInfo.Name = "btnHoot_AddInfo";
             this.btnHoot_AddInfo.Size = new System.Drawing.Size(65, 20);
             this.btnHoot_AddInfo.TabIndex = 14;
@@ -1177,7 +1178,7 @@
             // 
             // btnHoot_BrowseDatFile
             // 
-            this.btnHoot_BrowseDatFile.Location = new System.Drawing.Point(580, 32);
+            this.btnHoot_BrowseDatFile.Location = new System.Drawing.Point(580, 36);
             this.btnHoot_BrowseDatFile.Name = "btnHoot_BrowseDatFile";
             this.btnHoot_BrowseDatFile.Size = new System.Drawing.Size(28, 20);
             this.btnHoot_BrowseDatFile.TabIndex = 4;
@@ -1186,7 +1187,7 @@
             // 
             // btnHoot_BrowseCsvFile
             // 
-            this.btnHoot_BrowseCsvFile.Location = new System.Drawing.Point(270, 32);
+            this.btnHoot_BrowseCsvFile.Location = new System.Drawing.Point(270, 36);
             this.btnHoot_BrowseCsvFile.Name = "btnHoot_BrowseCsvFile";
             this.btnHoot_BrowseCsvFile.Size = new System.Drawing.Size(28, 20);
             this.btnHoot_BrowseCsvFile.TabIndex = 3;
@@ -1195,7 +1196,7 @@
             // 
             // tbHoot_DatSourceFile
             // 
-            this.tbHoot_DatSourceFile.Location = new System.Drawing.Point(315, 32);
+            this.tbHoot_DatSourceFile.Location = new System.Drawing.Point(315, 36);
             this.tbHoot_DatSourceFile.Name = "tbHoot_DatSourceFile";
             this.tbHoot_DatSourceFile.Size = new System.Drawing.Size(259, 23);
             this.tbHoot_DatSourceFile.TabIndex = 2;
@@ -1211,7 +1212,7 @@
             // 
             // tbHoot_CsvSourceFile
             // 
-            this.tbHoot_CsvSourceFile.Location = new System.Drawing.Point(6, 32);
+            this.tbHoot_CsvSourceFile.Location = new System.Drawing.Point(6, 36);
             this.tbHoot_CsvSourceFile.Name = "tbHoot_CsvSourceFile";
             this.tbHoot_CsvSourceFile.Size = new System.Drawing.Size(259, 23);
             this.tbHoot_CsvSourceFile.TabIndex = 0;
@@ -1220,7 +1221,7 @@
             // 
             this.gbHoot_Destination.Controls.Add(this.btnHoot_DestinationFileBrowse);
             this.gbHoot_Destination.Controls.Add(this.tbHoot_DatDestinationFile);
-            this.gbHoot_Destination.Location = new System.Drawing.Point(3, 61);
+            this.gbHoot_Destination.Location = new System.Drawing.Point(3, 64);
             this.gbHoot_Destination.Name = "gbHoot_Destination";
             this.gbHoot_Destination.Size = new System.Drawing.Size(302, 45);
             this.gbHoot_Destination.TabIndex = 13;
@@ -1281,7 +1282,7 @@
             // cbHootXML_SplitOutput
             // 
             this.cbHootXML_SplitOutput.AutoSize = true;
-            this.cbHootXML_SplitOutput.Location = new System.Drawing.Point(6, 38);
+            this.cbHootXML_SplitOutput.Location = new System.Drawing.Point(6, 39);
             this.cbHootXML_SplitOutput.Name = "cbHootXML_SplitOutput";
             this.cbHootXML_SplitOutput.Size = new System.Drawing.Size(172, 19);
             this.cbHootXML_SplitOutput.TabIndex = 1;
@@ -1291,7 +1292,7 @@
             // cbHootXML_CombineOutput
             // 
             this.cbHootXML_CombineOutput.AutoSize = true;
-            this.cbHootXML_CombineOutput.Location = new System.Drawing.Point(6, 19);
+            this.cbHootXML_CombineOutput.Location = new System.Drawing.Point(6, 17);
             this.cbHootXML_CombineOutput.Name = "cbHootXML_CombineOutput";
             this.cbHootXML_CombineOutput.Size = new System.Drawing.Size(222, 19);
             this.cbHootXML_CombineOutput.TabIndex = 0;
@@ -1321,7 +1322,7 @@
             // label10
             // 
             this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(6, 42);
+            this.label10.Location = new System.Drawing.Point(6, 45);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(212, 15);
             this.label10.TabIndex = 2;
@@ -1395,7 +1396,7 @@
             // label9
             // 
             this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(6, 42);
+            this.label9.Location = new System.Drawing.Point(6, 45);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(212, 15);
             this.label9.TabIndex = 5;
@@ -1406,14 +1407,14 @@
             this.tbNSF_nsfe2m3uSource.AllowDrop = true;
             this.tbNSF_nsfe2m3uSource.Location = new System.Drawing.Point(6, 19);
             this.tbNSF_nsfe2m3uSource.Name = "tbNSF_nsfe2m3uSource";
-            this.tbNSF_nsfe2m3uSource.Size = new System.Drawing.Size(259, 23);
+            this.tbNSF_nsfe2m3uSource.Size = new System.Drawing.Size(177, 23);
             this.tbNSF_nsfe2m3uSource.TabIndex = 0;
             this.tbNSF_nsfe2m3uSource.DragDrop += new System.Windows.Forms.DragEventHandler(this.tbNSF_nsfe2m3uSource_DragDrop);
             this.tbNSF_nsfe2m3uSource.DragEnter += new System.Windows.Forms.DragEventHandler(this.tbNSF_nsfe2m3uSource_DragEnter);
             // 
             // btnNSF_nsfe2m3uConvert
             // 
-            this.btnNSF_nsfe2m3uConvert.Location = new System.Drawing.Point(313, 19);
+            this.btnNSF_nsfe2m3uConvert.Location = new System.Drawing.Point(190, 19);
             this.btnNSF_nsfe2m3uConvert.Name = "btnNSF_nsfe2m3uConvert";
             this.btnNSF_nsfe2m3uConvert.Size = new System.Drawing.Size(75, 23);
             this.btnNSF_nsfe2m3uConvert.TabIndex = 1;
@@ -1477,7 +1478,7 @@
             // label13
             // 
             this.label13.AutoSize = true;
-            this.label13.Location = new System.Drawing.Point(6, 42);
+            this.label13.Location = new System.Drawing.Point(6, 45);
             this.label13.Name = "label13";
             this.label13.Size = new System.Drawing.Size(212, 15);
             this.label13.TabIndex = 3;
@@ -1488,14 +1489,14 @@
             this.tbGBS_gbsm3uSource.AllowDrop = true;
             this.tbGBS_gbsm3uSource.Location = new System.Drawing.Point(6, 19);
             this.tbGBS_gbsm3uSource.Name = "tbGBS_gbsm3uSource";
-            this.tbGBS_gbsm3uSource.Size = new System.Drawing.Size(259, 23);
+            this.tbGBS_gbsm3uSource.Size = new System.Drawing.Size(177, 23);
             this.tbGBS_gbsm3uSource.TabIndex = 0;
             this.tbGBS_gbsm3uSource.DragDrop += new System.Windows.Forms.DragEventHandler(this.tbGBS_gbsm3uSource_DragDrop);
             this.tbGBS_gbsm3uSource.DragEnter += new System.Windows.Forms.DragEventHandler(this.tbGBS_gbsm3uSource_DragEnter);
             // 
             // btnGBS_gbsm3uConvert
             // 
-            this.btnGBS_gbsm3uConvert.Location = new System.Drawing.Point(313, 19);
+            this.btnGBS_gbsm3uConvert.Location = new System.Drawing.Point(190, 19);
             this.btnGBS_gbsm3uConvert.Name = "btnGBS_gbsm3uConvert";
             this.btnGBS_gbsm3uConvert.Size = new System.Drawing.Size(75, 23);
             this.btnGBS_gbsm3uConvert.TabIndex = 1;
@@ -1560,7 +1561,7 @@
             // cbXsfPsf2Exe_StripGsfHeader
             // 
             this.cbXsfPsf2Exe_StripGsfHeader.AutoSize = true;
-            this.cbXsfPsf2Exe_StripGsfHeader.Location = new System.Drawing.Point(6, 38);
+            this.cbXsfPsf2Exe_StripGsfHeader.Location = new System.Drawing.Point(6, 39);
             this.cbXsfPsf2Exe_StripGsfHeader.Name = "cbXsfPsf2Exe_StripGsfHeader";
             this.cbXsfPsf2Exe_StripGsfHeader.Size = new System.Drawing.Size(253, 19);
             this.cbXsfPsf2Exe_StripGsfHeader.TabIndex = 1;
@@ -1570,7 +1571,7 @@
             // cbXsfPsf2Exe_IncludeOrigExt
             // 
             this.cbXsfPsf2Exe_IncludeOrigExt.AutoSize = true;
-            this.cbXsfPsf2Exe_IncludeOrigExt.Location = new System.Drawing.Point(6, 19);
+            this.cbXsfPsf2Exe_IncludeOrigExt.Location = new System.Drawing.Point(6, 17);
             this.cbXsfPsf2Exe_IncludeOrigExt.Name = "cbXsfPsf2Exe_IncludeOrigExt";
             this.cbXsfPsf2Exe_IncludeOrigExt.Size = new System.Drawing.Size(288, 19);
             this.cbXsfPsf2Exe_IncludeOrigExt.TabIndex = 0;
@@ -1591,7 +1592,7 @@
             // label12
             // 
             this.label12.AutoSize = true;
-            this.label12.Location = new System.Drawing.Point(6, 42);
+            this.label12.Location = new System.Drawing.Point(6, 45);
             this.label12.Name = "label12";
             this.label12.Size = new System.Drawing.Size(212, 15);
             this.label12.TabIndex = 2;
@@ -1660,9 +1661,9 @@
             // 
             // btn2sf_BrowseContainerRom
             // 
-            this.btn2sf_BrowseContainerRom.Location = new System.Drawing.Point(0, 0);
+            this.btn2sf_BrowseContainerRom.Location = new System.Drawing.Point(341, 19);
             this.btn2sf_BrowseContainerRom.Name = "btn2sf_BrowseContainerRom";
-            this.btn2sf_BrowseContainerRom.Size = new System.Drawing.Size(75, 23);
+            this.btn2sf_BrowseContainerRom.Size = new System.Drawing.Size(30, 23);
             this.btn2sf_BrowseContainerRom.TabIndex = 0;
             // 
             // tb2sf_ContainerPath
@@ -1675,7 +1676,7 @@
             // label14
             // 
             this.label14.AutoSize = true;
-            this.label14.Location = new System.Drawing.Point(6, 42);
+            this.label14.Location = new System.Drawing.Point(6, 45);
             this.label14.Name = "label14";
             this.label14.Size = new System.Drawing.Size(216, 15);
             this.label14.TabIndex = 3;
@@ -1769,14 +1770,14 @@
             // 
             // tb2sfTimer_2sfDirectory
             // 
-            this.tb2sfTimer_2sfDirectory.Location = new System.Drawing.Point(6, 37);
+            this.tb2sfTimer_2sfDirectory.Location = new System.Drawing.Point(6, 34);
             this.tb2sfTimer_2sfDirectory.Name = "tb2sfTimer_2sfDirectory";
             this.tb2sfTimer_2sfDirectory.Size = new System.Drawing.Size(316, 23);
             this.tb2sfTimer_2sfDirectory.TabIndex = 0;
             // 
             // tb2sfTimer_SdartPath
             // 
-            this.tb2sfTimer_SdartPath.Location = new System.Drawing.Point(6, 76);
+            this.tb2sfTimer_SdartPath.Location = new System.Drawing.Point(6, 79);
             this.tb2sfTimer_SdartPath.Name = "tb2sfTimer_SdartPath";
             this.tb2sfTimer_SdartPath.Size = new System.Drawing.Size(316, 23);
             this.tb2sfTimer_SdartPath.TabIndex = 1;
@@ -1828,7 +1829,7 @@
             this.groupBox10.Controls.Add(this.tbNDS_SdatExtractor_Source);
             this.groupBox10.Location = new System.Drawing.Point(6, 6);
             this.groupBox10.Name = "groupBox10";
-            this.groupBox10.Size = new System.Drawing.Size(294, 59);
+            this.groupBox10.Size = new System.Drawing.Size(294, 63);
             this.groupBox10.TabIndex = 1;
             this.groupBox10.TabStop = false;
             this.groupBox10.Text = "Source SDAT";
@@ -1836,7 +1837,7 @@
             // label17
             // 
             this.label17.AutoSize = true;
-            this.label17.Location = new System.Drawing.Point(6, 42);
+            this.label17.Location = new System.Drawing.Point(6, 45);
             this.label17.Name = "label17";
             this.label17.Size = new System.Drawing.Size(183, 15);
             this.label17.TabIndex = 1;

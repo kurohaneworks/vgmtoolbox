@@ -113,9 +113,9 @@
             // 
             // tbXsfBy
             // 
-            this.tbXsfBy.Location = new System.Drawing.Point(319, 98);
+            this.tbXsfBy.Location = new System.Drawing.Point(335, 98);
             this.tbXsfBy.Name = "tbXsfBy";
-            this.tbXsfBy.Size = new System.Drawing.Size(118, 20);
+            this.tbXsfBy.Size = new System.Drawing.Size(102, 20);
             this.tbXsfBy.TabIndex = 11;
             // 
             // tbYear

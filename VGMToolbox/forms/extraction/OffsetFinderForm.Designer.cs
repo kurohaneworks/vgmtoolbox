@@ -146,7 +146,7 @@
             // btnRefresh
             // 
             this.btnRefresh.Image = global::VGMToolbox.Properties.Resources.Button_Refresh_16x16;
-            this.btnRefresh.Location = new System.Drawing.Point(538, 42);
+            this.btnRefresh.Location = new System.Drawing.Point(540, 42);
             this.btnRefresh.Name = "btnRefresh";
             this.btnRefresh.Size = new System.Drawing.Size(20, 20);
             this.btnRefresh.TabIndex = 6;
@@ -155,7 +155,7 @@
             // 
             // btnSavePreset
             // 
-            this.btnSavePreset.Location = new System.Drawing.Point(497, 42);
+            this.btnSavePreset.Location = new System.Drawing.Point(490, 42);
             this.btnSavePreset.Name = "btnSavePreset";
             this.btnSavePreset.Size = new System.Drawing.Size(40, 20);
             this.btnSavePreset.TabIndex = 5;
@@ -174,7 +174,7 @@
             // 
             // btnLoadPreset
             // 
-            this.btnLoadPreset.Location = new System.Drawing.Point(456, 42);
+            this.btnLoadPreset.Location = new System.Drawing.Point(440, 42);
             this.btnLoadPreset.Name = "btnLoadPreset";
             this.btnLoadPreset.Size = new System.Drawing.Size(40, 20);
             this.btnLoadPreset.TabIndex = 3;
@@ -232,7 +232,7 @@
             // 
             // tbOffsetModuloSearchStringResult
             // 
-            this.tbOffsetModuloSearchStringResult.Location = new System.Drawing.Point(462, 36);
+            this.tbOffsetModuloSearchStringResult.Location = new System.Drawing.Point(480, 36);
             this.tbOffsetModuloSearchStringResult.Name = "tbOffsetModuloSearchStringResult";
             this.tbOffsetModuloSearchStringResult.Size = new System.Drawing.Size(33, 20);
             this.tbOffsetModuloSearchStringResult.TabIndex = 26;
@@ -240,7 +240,7 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(443, 39);
+            this.label1.Location = new System.Drawing.Point(459, 39);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(13, 13);
             this.label1.TabIndex = 25;
@@ -248,7 +248,7 @@
             // 
             // tbOffsetModuloSearchStringDivisor
             // 
-            this.tbOffsetModuloSearchStringDivisor.Location = new System.Drawing.Point(395, 36);
+            this.tbOffsetModuloSearchStringDivisor.Location = new System.Drawing.Point(410, 36);
             this.tbOffsetModuloSearchStringDivisor.Name = "tbOffsetModuloSearchStringDivisor";
             this.tbOffsetModuloSearchStringDivisor.Size = new System.Drawing.Size(42, 20);
             this.tbOffsetModuloSearchStringDivisor.TabIndex = 24;
@@ -275,7 +275,7 @@
             // 
             // tbStartingOffset
             // 
-            this.tbStartingOffset.Location = new System.Drawing.Point(395, 12);
+            this.tbStartingOffset.Location = new System.Drawing.Point(410, 12);
             this.tbStartingOffset.Name = "tbStartingOffset";
             this.tbStartingOffset.Size = new System.Drawing.Size(129, 20);
             this.tbStartingOffset.TabIndex = 3;

@@ -46,7 +46,7 @@
             // 
             // tbFormatName
             // 
-            this.tbFormatName.Location = new System.Drawing.Point(101, 12);
+            this.tbFormatName.Location = new System.Drawing.Point(106, 12);
             this.tbFormatName.Name = "tbFormatName";
             this.tbFormatName.Size = new System.Drawing.Size(136, 20);
             this.tbFormatName.TabIndex = 0;
@@ -71,22 +71,22 @@
             // 
             // tbAuthor
             // 
-            this.tbAuthor.Location = new System.Drawing.Point(101, 39);
+            this.tbAuthor.Location = new System.Drawing.Point(106, 39);
             this.tbAuthor.Name = "tbAuthor";
             this.tbAuthor.Size = new System.Drawing.Size(136, 20);
             this.tbAuthor.TabIndex = 3;
             // 
             // tbDestination
             // 
-            this.tbDestination.Location = new System.Drawing.Point(101, 99);
+            this.tbDestination.Location = new System.Drawing.Point(106, 99);
             this.tbDestination.Name = "tbDestination";
-            this.tbDestination.Size = new System.Drawing.Size(279, 20);
+            this.tbDestination.Size = new System.Drawing.Size(272, 20);
             this.tbDestination.TabIndex = 4;
             // 
             // lblDestination
             // 
             this.lblDestination.AutoSize = true;
-            this.lblDestination.Location = new System.Drawing.Point(19, 102);
+            this.lblDestination.Location = new System.Drawing.Point(15, 102);
             this.lblDestination.Name = "lblDestination";
             this.lblDestination.Size = new System.Drawing.Size(76, 13);
             this.lblDestination.TabIndex = 5;
@@ -129,16 +129,16 @@
             // 
             // tbNotesWarnings
             // 
-            this.tbNotesWarnings.Location = new System.Drawing.Point(101, 65);
+            this.tbNotesWarnings.Location = new System.Drawing.Point(106, 65);
             this.tbNotesWarnings.Name = "tbNotesWarnings";
-            this.tbNotesWarnings.Size = new System.Drawing.Size(309, 20);
+            this.tbNotesWarnings.Size = new System.Drawing.Size(304, 20);
             this.tbNotesWarnings.TabIndex = 7;
             // 
             // btnSaveSettings
             // 
-            this.btnSaveSettings.Location = new System.Drawing.Point(338, 125);
+            this.btnSaveSettings.Location = new System.Drawing.Point(306, 125);
             this.btnSaveSettings.Name = "btnSaveSettings";
-            this.btnSaveSettings.Size = new System.Drawing.Size(72, 20);
+            this.btnSaveSettings.Size = new System.Drawing.Size(104, 23);
             this.btnSaveSettings.TabIndex = 8;
             this.btnSaveSettings.Text = "Save Settings";
             this.btnSaveSettings.UseVisualStyleBackColor = true;
@@ -148,7 +148,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.ClientSize = new System.Drawing.Size(422, 151);
+            this.ClientSize = new System.Drawing.Size(422, 155);
             this.Controls.Add(this.btnSaveSettings);
             this.Controls.Add(this.grpDetails);
             this.Controls.Add(this.tbDestination);

@@ -37,36 +37,36 @@
             // 
             // comboByteOrder
             // 
-            this.comboByteOrder.Location = new System.Drawing.Point(333, 3);
+            this.comboByteOrder.Location = new System.Drawing.Point(358, 3);
             // 
             // comboSize
             // 
-            this.comboSize.Location = new System.Drawing.Point(199, 3);
+            this.comboSize.Location = new System.Drawing.Point(220, 3);
             // 
             // tbOffset
             // 
-            this.tbOffset.Location = new System.Drawing.Point(51, 3);
+            this.tbOffset.Location = new System.Drawing.Point(62, 3);
             // 
             // lblByteOrder
             // 
-            this.lblByteOrder.Location = new System.Drawing.Point(252, 6);
+            this.lblByteOrder.Location = new System.Drawing.Point(268, 6);
             // 
             // lblSizeLabel
             // 
-            this.lblSizeLabel.Location = new System.Drawing.Point(127, 6);
+            this.lblSizeLabel.Location = new System.Drawing.Point(140, 6);
             // 
             // tbCalculation
             // 
-            this.tbCalculation.Location = new System.Drawing.Point(314, 30);
+            this.tbCalculation.Location = new System.Drawing.Point(354, 30);
             this.tbCalculation.Name = "tbCalculation";
-            this.tbCalculation.Size = new System.Drawing.Size(108, 20);
+            this.tbCalculation.Size = new System.Drawing.Size(93, 20);
             this.tbCalculation.TabIndex = 22;
             this.toolTip1.SetToolTip(this.tbCalculation, "use $V to represent the value at the offset");
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(-2, 33);
+            this.label1.Location = new System.Drawing.Point(2, 33);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(301, 13);
             this.label1.TabIndex = 23;
@@ -75,7 +75,7 @@
             // lblAtOffset
             // 
             this.lblAtOffset.AutoSize = true;
-            this.lblAtOffset.Location = new System.Drawing.Point(-2, 6);
+            this.lblAtOffset.Location = new System.Drawing.Point(2, 6);
             this.lblAtOffset.Name = "lblAtOffset";
             this.lblAtOffset.Size = new System.Drawing.Size(47, 13);
             this.lblAtOffset.TabIndex = 24;
@@ -89,7 +89,7 @@
             this.Controls.Add(this.lblAtOffset);
             this.Controls.Add(this.tbCalculation);
             this.Name = "CalculatingOffsetDescriptionControl";
-            this.Size = new System.Drawing.Size(422, 52);
+            this.Size = new System.Drawing.Size(452, 52);
             this.Controls.SetChildIndex(this.tbOffset, 0);
             this.Controls.SetChildIndex(this.tbCalculation, 0);
             this.Controls.SetChildIndex(this.comboSize, 0);

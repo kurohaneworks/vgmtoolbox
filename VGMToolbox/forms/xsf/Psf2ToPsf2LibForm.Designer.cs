@@ -127,7 +127,7 @@
             // 
             // tbFilePrefix
             // 
-            this.tbFilePrefix.Location = new System.Drawing.Point(96, 22);
+            this.tbFilePrefix.Location = new System.Drawing.Point(116, 22);
             this.tbFilePrefix.Name = "tbFilePrefix";
             this.tbFilePrefix.Size = new System.Drawing.Size(143, 20);
             this.tbFilePrefix.TabIndex = 1;

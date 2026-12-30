@@ -127,7 +127,7 @@
             // 
             // tbMinimumSize
             // 
-            this.tbMinimumSize.Location = new System.Drawing.Point(120, 13);
+            this.tbMinimumSize.Location = new System.Drawing.Point(138, 13);
             this.tbMinimumSize.Name = "tbMinimumSize";
             this.tbMinimumSize.Size = new System.Drawing.Size(100, 20);
             this.tbMinimumSize.TabIndex = 0;

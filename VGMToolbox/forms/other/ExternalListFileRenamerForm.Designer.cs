@@ -109,7 +109,7 @@
             // 
             // tbListFilesCodePage
             // 
-            this.tbListFilesCodePage.Location = new System.Drawing.Point(489, 39);
+            this.tbListFilesCodePage.Location = new System.Drawing.Point(556, 39);
             this.tbListFilesCodePage.Name = "tbListFilesCodePage";
             this.tbListFilesCodePage.Size = new System.Drawing.Size(50, 20);
             this.tbListFilesCodePage.TabIndex = 9;
@@ -117,7 +117,7 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(423, 43);
+            this.label6.Location = new System.Drawing.Point(478, 43);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(60, 13);
             this.label6.TabIndex = 8;
@@ -126,7 +126,7 @@
             // comboListFileNameTextFormat
             // 
             this.comboListFileNameTextFormat.FormattingEnabled = true;
-            this.comboListFileNameTextFormat.Location = new System.Drawing.Point(344, 39);
+            this.comboListFileNameTextFormat.Location = new System.Drawing.Point(392, 39);
             this.comboListFileNameTextFormat.Name = "comboListFileNameTextFormat";
             this.comboListFileNameTextFormat.Size = new System.Drawing.Size(73, 21);
             this.comboListFileNameTextFormat.TabIndex = 7;
@@ -137,7 +137,7 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(225, 43);
+            this.label5.Location = new System.Drawing.Point(254, 43);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(113, 13);
             this.label5.TabIndex = 6;
@@ -159,14 +159,14 @@
             // 
             // tbListFileTerminator
             // 
-            this.tbListFileTerminator.Location = new System.Drawing.Point(195, 18);
+            this.tbListFileTerminator.Location = new System.Drawing.Point(218, 18);
             this.tbListFileTerminator.Name = "tbListFileTerminator";
             this.tbListFileTerminator.Size = new System.Drawing.Size(46, 20);
             this.tbListFileTerminator.TabIndex = 3;
             // 
             // tbListFileStaticSize
             // 
-            this.tbListFileStaticSize.Location = new System.Drawing.Point(410, 18);
+            this.tbListFileStaticSize.Location = new System.Drawing.Point(456, 18);
             this.tbListFileStaticSize.Name = "tbListFileStaticSize";
             this.tbListFileStaticSize.Size = new System.Drawing.Size(49, 20);
             this.tbListFileStaticSize.TabIndex = 2;
@@ -186,7 +186,7 @@
             // rbListFileStaticSize
             // 
             this.rbListFileStaticSize.AutoSize = true;
-            this.rbListFileStaticSize.Location = new System.Drawing.Point(257, 18);
+            this.rbListFileStaticSize.Location = new System.Drawing.Point(278, 18);
             this.rbListFileStaticSize.Name = "rbListFileStaticSize";
             this.rbListFileStaticSize.Size = new System.Drawing.Size(147, 17);
             this.rbListFileStaticSize.TabIndex = 0;
@@ -197,7 +197,7 @@
             // 
             // tbListFileOffsetToFileList
             // 
-            this.tbListFileOffsetToFileList.Location = new System.Drawing.Point(146, 40);
+            this.tbListFileOffsetToFileList.Location = new System.Drawing.Point(166, 40);
             this.tbListFileOffsetToFileList.Name = "tbListFileOffsetToFileList";
             this.tbListFileOffsetToFileList.Size = new System.Drawing.Size(73, 20);
             this.tbListFileOffsetToFileList.TabIndex = 4;
@@ -213,7 +213,7 @@
             // 
             // btnBrowseListFile
             // 
-            this.btnBrowseListFile.Location = new System.Drawing.Point(401, 14);
+            this.btnBrowseListFile.Location = new System.Drawing.Point(420, 14);
             this.btnBrowseListFile.Name = "btnBrowseListFile";
             this.btnBrowseListFile.Size = new System.Drawing.Size(24, 20);
             this.btnBrowseListFile.TabIndex = 2;
@@ -233,7 +233,7 @@
             // tbListFile
             // 
             this.tbListFile.AllowDrop = true;
-            this.tbListFile.Location = new System.Drawing.Point(116, 14);
+            this.tbListFile.Location = new System.Drawing.Point(132, 14);
             this.tbListFile.Name = "tbListFile";
             this.tbListFile.Size = new System.Drawing.Size(279, 20);
             this.tbListFile.TabIndex = 0;

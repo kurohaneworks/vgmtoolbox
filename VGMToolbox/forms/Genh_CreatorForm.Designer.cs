@@ -474,7 +474,7 @@
             // 
             // totalSamplesOffsetDescription
             // 
-            this.totalSamplesOffsetDescription.Location = new System.Drawing.Point(108, 159);
+            this.totalSamplesOffsetDescription.Location = new System.Drawing.Point(108, 162);
             this.totalSamplesOffsetDescription.Name = "totalSamplesOffsetDescription";
             this.totalSamplesOffsetDescription.OffsetByteOrder = "Little Endian";
             this.totalSamplesOffsetDescription.OffsetSize = "4";
@@ -505,7 +505,7 @@
             // 
             // tbTotalSamples
             // 
-            this.tbTotalSamples.Location = new System.Drawing.Point(122, 138);
+            this.tbTotalSamples.Location = new System.Drawing.Point(146, 138);
             this.tbTotalSamples.Name = "tbTotalSamples";
             this.tbTotalSamples.Size = new System.Drawing.Size(100, 20);
             this.tbTotalSamples.TabIndex = 37;
@@ -565,7 +565,7 @@
             // 
             // loopEndOffsetDescription
             // 
-            this.loopEndOffsetDescription.Location = new System.Drawing.Point(108, 83);
+            this.loopEndOffsetDescription.Location = new System.Drawing.Point(108, 85);
             this.loopEndOffsetDescription.Name = "loopEndOffsetDescription";
             this.loopEndOffsetDescription.OffsetByteOrder = "Little Endian";
             this.loopEndOffsetDescription.OffsetSize = "4";
@@ -575,7 +575,7 @@
             // 
             // tbLoopEnd
             // 
-            this.tbLoopEnd.Location = new System.Drawing.Point(123, 62);
+            this.tbLoopEnd.Location = new System.Drawing.Point(146, 62);
             this.tbLoopEnd.Name = "tbLoopEnd";
             this.tbLoopEnd.Size = new System.Drawing.Size(100, 20);
             this.tbLoopEnd.TabIndex = 10;
@@ -593,7 +593,7 @@
             // 
             // tbLoopStart
             // 
-            this.tbLoopStart.Location = new System.Drawing.Point(122, 13);
+            this.tbLoopStart.Location = new System.Drawing.Point(146, 13);
             this.tbLoopStart.Name = "tbLoopStart";
             this.tbLoopStart.Size = new System.Drawing.Size(100, 20);
             this.tbLoopStart.TabIndex = 8;
@@ -612,7 +612,7 @@
             // 
             this.cbManualEntry.AutoSize = true;
             this.cbManualEntry.Checked = true;
-            this.cbManualEntry.Location = new System.Drawing.Point(14, 108);
+            this.cbManualEntry.Location = new System.Drawing.Point(14, 114);
             this.cbManualEntry.Name = "cbManualEntry";
             this.cbManualEntry.Size = new System.Drawing.Size(87, 17);
             this.cbManualEntry.TabIndex = 28;
@@ -624,7 +624,7 @@
             // cbFindLoop
             // 
             this.cbFindLoop.AutoSize = true;
-            this.cbFindLoop.Location = new System.Drawing.Point(278, 108);
+            this.cbFindLoop.Location = new System.Drawing.Point(278, 114);
             this.cbFindLoop.Name = "cbFindLoop";
             this.cbFindLoop.Size = new System.Drawing.Size(72, 17);
             this.cbFindLoop.TabIndex = 27;
@@ -635,7 +635,7 @@
             // cbNoLoops
             // 
             this.cbNoLoops.AutoSize = true;
-            this.cbNoLoops.Location = new System.Drawing.Point(107, 108);
+            this.cbNoLoops.Location = new System.Drawing.Point(107, 114);
             this.cbNoLoops.Name = "cbNoLoops";
             this.cbNoLoops.Size = new System.Drawing.Size(71, 17);
             this.cbNoLoops.TabIndex = 25;
@@ -646,7 +646,7 @@
             // cbLoopFileEnd
             // 
             this.cbLoopFileEnd.AutoSize = true;
-            this.cbLoopFileEnd.Location = new System.Drawing.Point(187, 108);
+            this.cbLoopFileEnd.Location = new System.Drawing.Point(187, 114);
             this.cbLoopFileEnd.Name = "cbLoopFileEnd";
             this.cbLoopFileEnd.Size = new System.Drawing.Size(85, 17);
             this.cbLoopFileEnd.TabIndex = 26;
@@ -682,7 +682,7 @@
             // 
             // tbRawDataSize
             // 
-            this.tbRawDataSize.Location = new System.Drawing.Point(382, 13);
+            this.tbRawDataSize.Location = new System.Drawing.Point(404, 13);
             this.tbRawDataSize.Name = "tbRawDataSize";
             this.tbRawDataSize.Size = new System.Drawing.Size(94, 20);
             this.tbRawDataSize.TabIndex = 36;
@@ -719,7 +719,7 @@
             // 
             // channelsOffsetDescription
             // 
-            this.channelsOffsetDescription.Location = new System.Drawing.Point(104, 125);
+            this.channelsOffsetDescription.Location = new System.Drawing.Point(104, 128);
             this.channelsOffsetDescription.Name = "channelsOffsetDescription";
             this.channelsOffsetDescription.OffsetByteOrder = "Little Endian";
             this.channelsOffsetDescription.OffsetSize = "4";
@@ -816,7 +816,7 @@
             // 
             // frequencyOffsetDescription
             // 
-            this.frequencyOffsetDescription.Location = new System.Drawing.Point(104, 180);
+            this.frequencyOffsetDescription.Location = new System.Drawing.Point(104, 183);
             this.frequencyOffsetDescription.Name = "frequencyOffsetDescription";
             this.frequencyOffsetDescription.OffsetByteOrder = "Little Endian";
             this.frequencyOffsetDescription.OffsetSize = "4";

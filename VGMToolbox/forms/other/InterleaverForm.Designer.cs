@@ -100,7 +100,7 @@
             this.grpOptions.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.grpOptions.Location = new System.Drawing.Point(0, 210);
             this.grpOptions.Name = "grpOptions";
-            this.grpOptions.Size = new System.Drawing.Size(674, 165);
+            this.grpOptions.Size = new System.Drawing.Size(674, 175);
             this.grpOptions.TabIndex = 7;
             this.grpOptions.TabStop = false;
             this.grpOptions.Text = "Options";
@@ -114,7 +114,7 @@
             this.grpFillBytes.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpFillBytes.Location = new System.Drawing.Point(3, 46);
             this.grpFillBytes.Name = "grpFillBytes";
-            this.grpFillBytes.Size = new System.Drawing.Size(668, 58);
+            this.grpFillBytes.Size = new System.Drawing.Size(668, 66);
             this.grpFillBytes.TabIndex = 7;
             this.grpFillBytes.TabStop = false;
             this.grpFillBytes.Text = "When files sizes differ:";
@@ -134,7 +134,7 @@
             // lblFillBytes
             // 
             this.lblFillBytes.AutoSize = true;
-            this.lblFillBytes.Location = new System.Drawing.Point(156, 39);
+            this.lblFillBytes.Location = new System.Drawing.Point(182, 41);
             this.lblFillBytes.Name = "lblFillBytes";
             this.lblFillBytes.Size = new System.Drawing.Size(128, 13);
             this.lblFillBytes.TabIndex = 6;
@@ -143,7 +143,7 @@
             // rbUseFillBytes
             // 
             this.rbUseFillBytes.AutoSize = true;
-            this.rbUseFillBytes.Location = new System.Drawing.Point(6, 37);
+            this.rbUseFillBytes.Location = new System.Drawing.Point(6, 39);
             this.rbUseFillBytes.Name = "rbUseFillBytes";
             this.rbUseFillBytes.Size = new System.Drawing.Size(100, 17);
             this.rbUseFillBytes.TabIndex = 4;
@@ -154,7 +154,7 @@
             // 
             // tbFillBytes
             // 
-            this.tbFillBytes.Location = new System.Drawing.Point(109, 36);
+            this.tbFillBytes.Location = new System.Drawing.Point(132, 38);
             this.tbFillBytes.Name = "tbFillBytes";
             this.tbFillBytes.Size = new System.Drawing.Size(41, 20);
             this.tbFillBytes.TabIndex = 5;

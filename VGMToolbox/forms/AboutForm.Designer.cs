@@ -116,6 +116,10 @@
             this.okButton.AutoSize = true;
             this.okButton.Anchor = System.Windows.Forms.AnchorStyles.None;
             layout.Controls.Add(this.tbMain);
+            foreach (System.Windows.Forms.Control item in new System.Windows.Forms.Control[] { this.label1, this.linkLabelHomePage, this.linkLabelSupport, this.label2 })
+            {
+                item.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            }
             layout.Controls.Add(this.label1);
             layout.Controls.Add(this.linkLabelHomePage);
             layout.Controls.Add(this.linkLabelSupport);

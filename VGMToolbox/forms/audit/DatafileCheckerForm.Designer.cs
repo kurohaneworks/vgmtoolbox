@@ -97,7 +97,7 @@
             // lblSourceDataFile
             // 
             this.lblSourceDataFile.AutoSize = true;
-            this.lblSourceDataFile.Location = new System.Drawing.Point(3, 18);
+            this.lblSourceDataFile.Location = new System.Drawing.Point(3, 15);
             this.lblSourceDataFile.Name = "lblSourceDataFile";
             this.lblSourceDataFile.Size = new System.Drawing.Size(80, 13);
             this.lblSourceDataFile.TabIndex = 4;

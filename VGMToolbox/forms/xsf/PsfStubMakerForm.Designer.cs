@@ -406,7 +406,7 @@
             // 
             // tbDriverText
             // 
-            this.tbDriverText.Location = new System.Drawing.Point(101, 41);
+            this.tbDriverText.Location = new System.Drawing.Point(120, 41);
             this.tbDriverText.Name = "tbDriverText";
             this.tbDriverText.Size = new System.Drawing.Size(260, 20);
             this.tbDriverText.TabIndex = 1;

@@ -92,7 +92,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(222, 66);
+            this.label2.Location = new System.Drawing.Point(245, 66);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(183, 13);
             this.label2.TabIndex = 7;
@@ -112,21 +112,21 @@
             // 
             // tbNameOffset
             // 
-            this.tbNameOffset.Location = new System.Drawing.Point(116, 17);
+            this.tbNameOffset.Location = new System.Drawing.Point(132, 17);
             this.tbNameOffset.Name = "tbNameOffset";
             this.tbNameOffset.Size = new System.Drawing.Size(100, 20);
             this.tbNameOffset.TabIndex = 5;
             // 
             // tbNameLength
             // 
-            this.tbNameLength.Location = new System.Drawing.Point(116, 40);
+            this.tbNameLength.Location = new System.Drawing.Point(132, 40);
             this.tbNameLength.Name = "tbNameLength";
             this.tbNameLength.Size = new System.Drawing.Size(100, 20);
             this.tbNameLength.TabIndex = 4;
             // 
             // tbTerminatorBytes
             // 
-            this.tbTerminatorBytes.Location = new System.Drawing.Point(116, 63);
+            this.tbTerminatorBytes.Location = new System.Drawing.Point(132, 63);
             this.tbTerminatorBytes.Name = "tbTerminatorBytes";
             this.tbTerminatorBytes.Size = new System.Drawing.Size(100, 20);
             this.tbTerminatorBytes.TabIndex = 3;

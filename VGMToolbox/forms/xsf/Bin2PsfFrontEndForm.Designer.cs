@@ -378,7 +378,7 @@
             // cbForceSepTrackNo
             // 
             this.cbForceSepTrackNo.AutoSize = true;
-            this.cbForceSepTrackNo.Location = new System.Drawing.Point(6, 145);
+            this.cbForceSepTrackNo.Location = new System.Drawing.Point(6, 157);
             this.cbForceSepTrackNo.Name = "cbForceSepTrackNo";
             this.cbForceSepTrackNo.Size = new System.Drawing.Size(148, 17);
             this.cbForceSepTrackNo.TabIndex = 13;
@@ -389,7 +389,7 @@
             // sepTrackUpDown
             // 
             this.sepTrackUpDown.Enabled = false;
-            this.sepTrackUpDown.Location = new System.Drawing.Point(160, 144);
+            this.sepTrackUpDown.Location = new System.Drawing.Point(178, 156);
             this.sepTrackUpDown.Maximum = new decimal(new int[] {
             255,
             0,
@@ -403,7 +403,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.ClientSize = new System.Drawing.Size(638, 467);
+            this.ClientSize = new System.Drawing.Size(638, 572);
             this.Controls.Add(this.grpOptions);
             this.Controls.Add(this.grpSource);
             this.Controls.Add(this.grpGenericDrivers);

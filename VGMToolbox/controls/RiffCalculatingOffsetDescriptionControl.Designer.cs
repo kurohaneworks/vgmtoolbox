@@ -41,36 +41,36 @@
             // 
             // comboByteOrder
             // 
-            this.comboByteOrder.Location = new System.Drawing.Point(202, 32);
+            this.comboByteOrder.Location = new System.Drawing.Point(220, 32);
             // 
             // comboSize
             // 
-            this.comboSize.Location = new System.Drawing.Point(68, 32);
+            this.comboSize.Location = new System.Drawing.Point(82, 32);
             // 
             // tbOffset
             // 
-            this.tbOffset.Location = new System.Drawing.Point(35, 3);
+            this.tbOffset.Location = new System.Drawing.Point(46, 3);
             // 
             // lblByteOrder
             // 
-            this.lblByteOrder.Location = new System.Drawing.Point(121, 35);
+            this.lblByteOrder.Location = new System.Drawing.Point(130, 35);
             // 
             // lblSizeLabel
             // 
-            this.lblSizeLabel.Location = new System.Drawing.Point(-4, 35);
+            this.lblSizeLabel.Location = new System.Drawing.Point(2, 35);
             // 
             // tbCalculation
             // 
-            this.tbCalculation.Location = new System.Drawing.Point(307, 58);
+            this.tbCalculation.Location = new System.Drawing.Point(354, 58);
             this.tbCalculation.Name = "tbCalculation";
-            this.tbCalculation.Size = new System.Drawing.Size(87, 20);
+            this.tbCalculation.Size = new System.Drawing.Size(93, 20);
             this.tbCalculation.TabIndex = 22;
             this.toolTip1.SetToolTip(this.tbCalculation, "use $V to represent the value at the offset");
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(-4, 61);
+            this.label1.Location = new System.Drawing.Point(2, 61);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(301, 13);
             this.label1.TabIndex = 23;
@@ -79,7 +79,7 @@
             // lblAtOffset
             // 
             this.lblAtOffset.AutoSize = true;
-            this.lblAtOffset.Location = new System.Drawing.Point(-4, 6);
+            this.lblAtOffset.Location = new System.Drawing.Point(2, 6);
             this.lblAtOffset.Name = "lblAtOffset";
             this.lblAtOffset.Size = new System.Drawing.Size(33, 13);
             this.lblAtOffset.TabIndex = 24;
@@ -88,7 +88,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(111, 6);
+            this.label2.Location = new System.Drawing.Point(124, 6);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(45, 13);
             this.label2.TabIndex = 25;
@@ -97,15 +97,15 @@
             // cbRiffRelativeLocation
             // 
             this.cbRiffRelativeLocation.FormattingEnabled = true;
-            this.cbRiffRelativeLocation.Location = new System.Drawing.Point(162, 3);
+            this.cbRiffRelativeLocation.Location = new System.Drawing.Point(182, 3);
             this.cbRiffRelativeLocation.Name = "cbRiffRelativeLocation";
-            this.cbRiffRelativeLocation.Size = new System.Drawing.Size(64, 21);
+            this.cbRiffRelativeLocation.Size = new System.Drawing.Size(80, 21);
             this.cbRiffRelativeLocation.TabIndex = 26;
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(232, 6);
+            this.label3.Location = new System.Drawing.Point(272, 6);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(75, 13);
             this.label3.TabIndex = 27;
@@ -114,9 +114,9 @@
             // cbRiffChunkList
             // 
             this.cbRiffChunkList.FormattingEnabled = true;
-            this.cbRiffChunkList.Location = new System.Drawing.Point(313, 3);
+            this.cbRiffChunkList.Location = new System.Drawing.Point(358, 3);
             this.cbRiffChunkList.Name = "cbRiffChunkList";
-            this.cbRiffChunkList.Size = new System.Drawing.Size(81, 21);
+            this.cbRiffChunkList.Size = new System.Drawing.Size(89, 21);
             this.cbRiffChunkList.TabIndex = 28;
             // 
             // RiffCalculatingOffsetDescriptionControl
@@ -131,7 +131,7 @@
             this.Controls.Add(this.lblAtOffset);
             this.Controls.Add(this.tbCalculation);
             this.Name = "RiffCalculatingOffsetDescriptionControl";
-            this.Size = new System.Drawing.Size(399, 82);
+            this.Size = new System.Drawing.Size(452, 82);
             this.Controls.SetChildIndex(this.tbOffset, 0);
             this.Controls.SetChildIndex(this.tbCalculation, 0);
             this.Controls.SetChildIndex(this.comboSize, 0);
