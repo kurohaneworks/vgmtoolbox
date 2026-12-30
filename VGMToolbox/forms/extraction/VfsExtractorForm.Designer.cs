@@ -154,7 +154,7 @@
             this.grpFileCount.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpFileCount.Location = new System.Drawing.Point(0, 0);
             this.grpFileCount.Name = "grpFileCount";
-            this.grpFileCount.Size = new System.Drawing.Size(784, 131);
+            this.grpFileCount.Size = new System.Drawing.Size(784, 150);
             this.grpFileCount.TabIndex = 7;
             this.grpFileCount.TabStop = false;
             this.grpFileCount.Text = "Header Size or File Count";
@@ -162,7 +162,7 @@
             // rbReadHeaderToEof
             // 
             this.rbReadHeaderToEof.AutoSize = true;
-            this.rbReadHeaderToEof.Location = new System.Drawing.Point(6, 112);
+            this.rbReadHeaderToEof.Location = new System.Drawing.Point(6, 126);
             this.rbReadHeaderToEof.Name = "rbReadHeaderToEof";
             this.rbReadHeaderToEof.Size = new System.Drawing.Size(125, 17);
             this.rbReadHeaderToEof.TabIndex = 18;
@@ -173,7 +173,7 @@
             // 
             // fileCountOffsetDescription
             // 
-            this.fileCountOffsetDescription.Location = new System.Drawing.Point(148, 86);
+            this.fileCountOffsetDescription.Location = new System.Drawing.Point(168, 96);
             this.fileCountOffsetDescription.Name = "fileCountOffsetDescription";
             this.fileCountOffsetDescription.OffsetByteOrder = "Little Endian";
             this.fileCountOffsetDescription.OffsetSize = "4";
@@ -183,7 +183,7 @@
             // 
             // headerSizeOffsetDescription
             // 
-            this.headerSizeOffsetDescription.Location = new System.Drawing.Point(148, 38);
+            this.headerSizeOffsetDescription.Location = new System.Drawing.Point(168, 42);
             this.headerSizeOffsetDescription.Name = "headerSizeOffsetDescription";
             this.headerSizeOffsetDescription.OffsetByteOrder = "Little Endian";
             this.headerSizeOffsetDescription.OffsetSize = "4";
@@ -194,7 +194,7 @@
             // rbHeaderSizeOffset
             // 
             this.rbHeaderSizeOffset.AutoSize = true;
-            this.rbHeaderSizeOffset.Location = new System.Drawing.Point(6, 42);
+            this.rbHeaderSizeOffset.Location = new System.Drawing.Point(6, 46);
             this.rbHeaderSizeOffset.Name = "rbHeaderSizeOffset";
             this.rbHeaderSizeOffset.Size = new System.Drawing.Size(136, 17);
             this.rbHeaderSizeOffset.TabIndex = 10;
@@ -204,7 +204,7 @@
             // 
             // tbHeaderSizeValue
             // 
-            this.tbHeaderSizeValue.Location = new System.Drawing.Point(148, 18);
+            this.tbHeaderSizeValue.Location = new System.Drawing.Point(168, 18);
             this.tbHeaderSizeValue.Name = "tbHeaderSizeValue";
             this.tbHeaderSizeValue.Size = new System.Drawing.Size(70, 20);
             this.tbHeaderSizeValue.TabIndex = 9;
@@ -223,7 +223,7 @@
             // 
             // tbStaticFileCount
             // 
-            this.tbStaticFileCount.Location = new System.Drawing.Point(148, 65);
+            this.tbStaticFileCount.Location = new System.Drawing.Point(168, 72);
             this.tbStaticFileCount.MaxLength = 10;
             this.tbStaticFileCount.Name = "tbStaticFileCount";
             this.tbStaticFileCount.Size = new System.Drawing.Size(70, 20);
@@ -232,7 +232,7 @@
             // rbFileCountOffset
             // 
             this.rbFileCountOffset.AutoSize = true;
-            this.rbFileCountOffset.Location = new System.Drawing.Point(6, 89);
+            this.rbFileCountOffset.Location = new System.Drawing.Point(6, 100);
             this.rbFileCountOffset.Name = "rbFileCountOffset";
             this.rbFileCountOffset.Size = new System.Drawing.Size(125, 17);
             this.rbFileCountOffset.TabIndex = 1;
@@ -244,7 +244,7 @@
             // rbStaticFileCount
             // 
             this.rbStaticFileCount.AutoSize = true;
-            this.rbStaticFileCount.Location = new System.Drawing.Point(6, 66);
+            this.rbStaticFileCount.Location = new System.Drawing.Point(6, 73);
             this.rbStaticFileCount.Name = "rbStaticFileCount";
             this.rbStaticFileCount.Size = new System.Drawing.Size(107, 17);
             this.rbStaticFileCount.TabIndex = 0;
@@ -270,7 +270,7 @@
             // btnRefresh
             // 
             this.btnRefresh.Image = global::VGMToolbox.Properties.Resources.Button_Refresh_16x16;
-            this.btnRefresh.Location = new System.Drawing.Point(507, 16);
+            this.btnRefresh.Location = new System.Drawing.Point(519, 16);
             this.btnRefresh.Name = "btnRefresh";
             this.btnRefresh.Size = new System.Drawing.Size(21, 21);
             this.btnRefresh.TabIndex = 3;
@@ -279,7 +279,7 @@
             // 
             // btnSavePreset
             // 
-            this.btnSavePreset.Location = new System.Drawing.Point(457, 16);
+            this.btnSavePreset.Location = new System.Drawing.Point(463, 16);
             this.btnSavePreset.Name = "btnSavePreset";
             this.btnSavePreset.Size = new System.Drawing.Size(48, 21);
             this.btnSavePreset.TabIndex = 2;
@@ -316,7 +316,7 @@
             this.grpFileRecordInfo.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpFileRecordInfo.Location = new System.Drawing.Point(0, 131);
             this.grpFileRecordInfo.Name = "grpFileRecordInfo";
-            this.grpFileRecordInfo.Size = new System.Drawing.Size(784, 481);
+            this.grpFileRecordInfo.Size = new System.Drawing.Size(784, 518);
             this.grpFileRecordInfo.TabIndex = 9;
             this.grpFileRecordInfo.TabStop = false;
             this.grpFileRecordInfo.Text = "File Record Information";
@@ -397,14 +397,14 @@
             this.grpFileRecordName.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpFileRecordName.Location = new System.Drawing.Point(3, 265);
             this.grpFileRecordName.Name = "grpFileRecordName";
-            this.grpFileRecordName.Size = new System.Drawing.Size(778, 143);
+            this.grpFileRecordName.Size = new System.Drawing.Size(778, 156);
             this.grpFileRecordName.TabIndex = 7;
             this.grpFileRecordName.TabStop = false;
             this.grpFileRecordName.Text = "Individual File Name Location/Offset";
             // 
             // fileNameRelativeOffsetOffsetDescription
             // 
-            this.fileNameRelativeOffsetOffsetDescription.Location = new System.Drawing.Point(209, 85);
+            this.fileNameRelativeOffsetOffsetDescription.Location = new System.Drawing.Point(240, 96);
             this.fileNameRelativeOffsetOffsetDescription.Name = "fileNameRelativeOffsetOffsetDescription";
             this.fileNameRelativeOffsetOffsetDescription.OffsetByteOrder = "Little Endian";
             this.fileNameRelativeOffsetOffsetDescription.OffsetSize = "4";
@@ -414,7 +414,7 @@
             // 
             // fileNameAbsoluteOffsetOffsetDescription
             // 
-            this.fileNameAbsoluteOffsetOffsetDescription.Location = new System.Drawing.Point(209, 61);
+            this.fileNameAbsoluteOffsetOffsetDescription.Location = new System.Drawing.Point(240, 65);
             this.fileNameAbsoluteOffsetOffsetDescription.Name = "fileNameAbsoluteOffsetOffsetDescription";
             this.fileNameAbsoluteOffsetOffsetDescription.OffsetByteOrder = "Little Endian";
             this.fileNameAbsoluteOffsetOffsetDescription.OffsetSize = "4";
@@ -425,7 +425,7 @@
             // lblFileNameRecordRelativeLocation
             // 
             this.lblFileNameRecordRelativeLocation.AutoSize = true;
-            this.lblFileNameRecordRelativeLocation.Location = new System.Drawing.Point(90, 115);
+            this.lblFileNameRecordRelativeLocation.Location = new System.Drawing.Point(90, 130);
             this.lblFileNameRecordRelativeLocation.Name = "lblFileNameRecordRelativeLocation";
             this.lblFileNameRecordRelativeLocation.Size = new System.Drawing.Size(113, 13);
             this.lblFileNameRecordRelativeLocation.TabIndex = 18;
@@ -434,7 +434,7 @@
             // comboFileRecordNameRelativeLocation
             // 
             this.comboFileRecordNameRelativeLocation.FormattingEnabled = true;
-            this.comboFileRecordNameRelativeLocation.Location = new System.Drawing.Point(209, 112);
+            this.comboFileRecordNameRelativeLocation.Location = new System.Drawing.Point(240, 127);
             this.comboFileRecordNameRelativeLocation.Name = "comboFileRecordNameRelativeLocation";
             this.comboFileRecordNameRelativeLocation.Size = new System.Drawing.Size(198, 21);
             this.comboFileRecordNameRelativeLocation.TabIndex = 17;
@@ -444,7 +444,7 @@
             // rbFileNameRelativeOffset
             // 
             this.rbFileNameRelativeOffset.AutoSize = true;
-            this.rbFileNameRelativeOffset.Location = new System.Drawing.Point(3, 87);
+            this.rbFileNameRelativeOffset.Location = new System.Drawing.Point(3, 100);
             this.rbFileNameRelativeOffset.Name = "rbFileNameRelativeOffset";
             this.rbFileNameRelativeOffset.Size = new System.Drawing.Size(198, 17);
             this.rbFileNameRelativeOffset.TabIndex = 11;
@@ -456,7 +456,7 @@
             // rbFileNameAbsoluteOffset
             // 
             this.rbFileNameAbsoluteOffset.AutoSize = true;
-            this.rbFileNameAbsoluteOffset.Location = new System.Drawing.Point(3, 64);
+            this.rbFileNameAbsoluteOffset.Location = new System.Drawing.Point(3, 69);
             this.rbFileNameAbsoluteOffset.Name = "rbFileNameAbsoluteOffset";
             this.rbFileNameAbsoluteOffset.Size = new System.Drawing.Size(200, 17);
             this.rbFileNameAbsoluteOffset.TabIndex = 3;
@@ -479,7 +479,7 @@
             // 
             // tbFileRecordNameOffset
             // 
-            this.tbFileRecordNameOffset.Location = new System.Drawing.Point(312, 41);
+            this.tbFileRecordNameOffset.Location = new System.Drawing.Point(352, 41);
             this.tbFileRecordNameOffset.Name = "tbFileRecordNameOffset";
             this.tbFileRecordNameOffset.Size = new System.Drawing.Size(73, 20);
             this.tbFileRecordNameOffset.TabIndex = 1;
@@ -503,7 +503,7 @@
             this.grpIndividualFileLength.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpIndividualFileLength.Location = new System.Drawing.Point(3, 176);
             this.grpIndividualFileLength.Name = "grpIndividualFileLength";
-            this.grpIndividualFileLength.Size = new System.Drawing.Size(778, 89);
+            this.grpIndividualFileLength.Size = new System.Drawing.Size(778, 100);
             this.grpIndividualFileLength.TabIndex = 6;
             this.grpIndividualFileLength.TabStop = false;
             this.grpIndividualFileLength.Text = "Individual File Length";
@@ -511,18 +511,18 @@
             // fileLengthOffsetDescription
             // 
             this.fileLengthOffsetDescription.CalculationValue = "";
-            this.fileLengthOffsetDescription.Location = new System.Drawing.Point(90, 15);
+            this.fileLengthOffsetDescription.Location = new System.Drawing.Point(116, 15);
             this.fileLengthOffsetDescription.Name = "fileLengthOffsetDescription";
             this.fileLengthOffsetDescription.OffsetByteOrder = "Little Endian";
             this.fileLengthOffsetDescription.OffsetSize = "4";
             this.fileLengthOffsetDescription.OffsetValue = "";
-            this.fileLengthOffsetDescription.Size = new System.Drawing.Size(422, 53);
+            this.fileLengthOffsetDescription.Size = new System.Drawing.Size(452, 53);
             this.fileLengthOffsetDescription.TabIndex = 10;
             // 
             // rbUseOffsetsToDetermineLength
             // 
             this.rbUseOffsetsToDetermineLength.AutoSize = true;
-            this.rbUseOffsetsToDetermineLength.Location = new System.Drawing.Point(6, 65);
+            this.rbUseOffsetsToDetermineLength.Location = new System.Drawing.Point(6, 75);
             this.rbUseOffsetsToDetermineLength.Name = "rbUseOffsetsToDetermineLength";
             this.rbUseOffsetsToDetermineLength.Size = new System.Drawing.Size(220, 17);
             this.rbUseOffsetsToDetermineLength.TabIndex = 9;
@@ -555,7 +555,7 @@
             this.grpIndividualFileOffset.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpIndividualFileOffset.Location = new System.Drawing.Point(3, 61);
             this.grpIndividualFileOffset.Name = "grpIndividualFileOffset";
-            this.grpIndividualFileOffset.Size = new System.Drawing.Size(778, 115);
+            this.grpIndividualFileOffset.Size = new System.Drawing.Size(778, 128);
             this.grpIndividualFileOffset.TabIndex = 5;
             this.grpIndividualFileOffset.TabStop = false;
             this.grpIndividualFileOffset.Text = "Individual File Offset";
@@ -563,17 +563,17 @@
             // fileOffsetOffsetDescription
             // 
             this.fileOffsetOffsetDescription.CalculationValue = "";
-            this.fileOffsetOffsetDescription.Location = new System.Drawing.Point(84, 15);
+            this.fileOffsetOffsetDescription.Location = new System.Drawing.Point(116, 15);
             this.fileOffsetOffsetDescription.Name = "fileOffsetOffsetDescription";
             this.fileOffsetOffsetDescription.OffsetByteOrder = "Little Endian";
             this.fileOffsetOffsetDescription.OffsetSize = "4";
             this.fileOffsetOffsetDescription.OffsetValue = "";
-            this.fileOffsetOffsetDescription.Size = new System.Drawing.Size(422, 53);
+            this.fileOffsetOffsetDescription.Size = new System.Drawing.Size(452, 53);
             this.fileOffsetOffsetDescription.TabIndex = 15;
             // 
             // tbByteAlignement
             // 
-            this.tbByteAlignement.Location = new System.Drawing.Point(140, 90);
+            this.tbByteAlignement.Location = new System.Drawing.Point(164, 101);
             this.tbByteAlignement.Name = "tbByteAlignement";
             this.tbByteAlignement.Size = new System.Drawing.Size(73, 20);
             this.tbByteAlignement.TabIndex = 14;
@@ -581,7 +581,7 @@
             // cbDoOffsetByteAlginment
             // 
             this.cbDoOffsetByteAlginment.AutoSize = true;
-            this.cbDoOffsetByteAlginment.Location = new System.Drawing.Point(21, 92);
+            this.cbDoOffsetByteAlginment.Location = new System.Drawing.Point(21, 103);
             this.cbDoOffsetByteAlginment.Name = "cbDoOffsetByteAlginment";
             this.cbDoOffsetByteAlginment.Size = new System.Drawing.Size(117, 17);
             this.cbDoOffsetByteAlginment.TabIndex = 13;
@@ -592,7 +592,7 @@
             // lblUseFileLengthToDetermineOffset
             // 
             this.lblUseFileLengthToDetermineOffset.AutoSize = true;
-            this.lblUseFileLengthToDetermineOffset.Location = new System.Drawing.Point(219, 71);
+            this.lblUseFileLengthToDetermineOffset.Location = new System.Drawing.Point(248, 78);
             this.lblUseFileLengthToDetermineOffset.Name = "lblUseFileLengthToDetermineOffset";
             this.lblUseFileLengthToDetermineOffset.Size = new System.Drawing.Size(247, 13);
             this.lblUseFileLengthToDetermineOffset.TabIndex = 10;
@@ -600,7 +600,7 @@
             // 
             // tbUseFileLengthBeginOffset
             // 
-            this.tbUseFileLengthBeginOffset.Location = new System.Drawing.Point(140, 68);
+            this.tbUseFileLengthBeginOffset.Location = new System.Drawing.Point(164, 75);
             this.tbUseFileLengthBeginOffset.Name = "tbUseFileLengthBeginOffset";
             this.tbUseFileLengthBeginOffset.Size = new System.Drawing.Size(73, 20);
             this.tbUseFileLengthBeginOffset.TabIndex = 9;
@@ -608,7 +608,7 @@
             // rbUseFileSizeToDetermineOffset
             // 
             this.rbUseFileSizeToDetermineOffset.AutoSize = true;
-            this.rbUseFileSizeToDetermineOffset.Location = new System.Drawing.Point(6, 69);
+            this.rbUseFileSizeToDetermineOffset.Location = new System.Drawing.Point(6, 76);
             this.rbUseFileSizeToDetermineOffset.Name = "rbUseFileSizeToDetermineOffset";
             this.rbUseFileSizeToDetermineOffset.Size = new System.Drawing.Size(128, 17);
             this.rbUseFileSizeToDetermineOffset.TabIndex = 8;
@@ -645,7 +645,7 @@
             // lblFileRecordSizeNameWarning
             // 
             this.lblFileRecordSizeNameWarning.AutoSize = true;
-            this.lblFileRecordSizeNameWarning.Location = new System.Drawing.Point(222, 26);
+            this.lblFileRecordSizeNameWarning.Location = new System.Drawing.Point(245, 26);
             this.lblFileRecordSizeNameWarning.Name = "lblFileRecordSizeNameWarning";
             this.lblFileRecordSizeNameWarning.Size = new System.Drawing.Size(283, 13);
             this.lblFileRecordSizeNameWarning.TabIndex = 4;
@@ -663,14 +663,14 @@
             // comboFileRecordSize
             // 
             this.comboFileRecordSize.FormattingEnabled = true;
-            this.comboFileRecordSize.Location = new System.Drawing.Point(351, 2);
+            this.comboFileRecordSize.Location = new System.Drawing.Point(400, 2);
             this.comboFileRecordSize.Name = "comboFileRecordSize";
             this.comboFileRecordSize.Size = new System.Drawing.Size(70, 21);
             this.comboFileRecordSize.TabIndex = 1;
             // 
             // tbFileRecordsBeginOffset
             // 
-            this.tbFileRecordsBeginOffset.Location = new System.Drawing.Point(140, 2);
+            this.tbFileRecordsBeginOffset.Location = new System.Drawing.Point(160, 2);
             this.tbFileRecordsBeginOffset.Name = "tbFileRecordsBeginOffset";
             this.tbFileRecordsBeginOffset.Size = new System.Drawing.Size(73, 20);
             this.tbFileRecordsBeginOffset.TabIndex = 3;
@@ -678,7 +678,7 @@
             // lblFileRecordSize
             // 
             this.lblFileRecordSize.AutoSize = true;
-            this.lblFileRecordSize.Location = new System.Drawing.Point(219, 5);
+            this.lblFileRecordSize.Location = new System.Drawing.Point(245, 5);
             this.lblFileRecordSize.Name = "lblFileRecordSize";
             this.lblFileRecordSize.Size = new System.Drawing.Size(126, 13);
             this.lblFileRecordSize.TabIndex = 0;

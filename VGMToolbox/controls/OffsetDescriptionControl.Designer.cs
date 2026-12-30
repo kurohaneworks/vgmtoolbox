@@ -48,7 +48,7 @@
             // lblByteOrder
             // 
             this.lblByteOrder.AutoSize = true;
-            this.lblByteOrder.Location = new System.Drawing.Point(201, 6);
+            this.lblByteOrder.Location = new System.Drawing.Point(198, 6);
             this.lblByteOrder.Name = "lblByteOrder";
             this.lblByteOrder.Size = new System.Drawing.Size(75, 13);
             this.lblByteOrder.TabIndex = 19;
@@ -57,9 +57,9 @@
             // comboSize
             // 
             this.comboSize.FormattingEnabled = true;
-            this.comboSize.Location = new System.Drawing.Point(147, 3);
+            this.comboSize.Location = new System.Drawing.Point(153, 3);
             this.comboSize.Name = "comboSize";
-            this.comboSize.Size = new System.Drawing.Size(47, 21);
+            this.comboSize.Size = new System.Drawing.Size(39, 21);
             this.comboSize.TabIndex = 18;
             this.comboSize.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.comboSize_KeyPress);
             this.comboSize.KeyDown += new System.Windows.Forms.KeyEventHandler(this.comboSize_KeyDown);

@@ -96,7 +96,7 @@
             // tbDriverFile
             // 
             this.tbDriverFile.AllowDrop = true;
-            this.tbDriverFile.Location = new System.Drawing.Point(84, 13);
+            this.tbDriverFile.Location = new System.Drawing.Point(100, 13);
             this.tbDriverFile.Name = "tbDriverFile";
             this.tbDriverFile.Size = new System.Drawing.Size(229, 20);
             this.tbDriverFile.TabIndex = 5;
@@ -116,7 +116,7 @@
             // tbDspProgram
             // 
             this.tbDspProgram.AllowDrop = true;
-            this.tbDspProgram.Location = new System.Drawing.Point(84, 39);
+            this.tbDspProgram.Location = new System.Drawing.Point(100, 39);
             this.tbDspProgram.Name = "tbDspProgram";
             this.tbDspProgram.Size = new System.Drawing.Size(229, 20);
             this.tbDspProgram.TabIndex = 7;
@@ -145,7 +145,7 @@
             // tbSequenceFile
             // 
             this.tbSequenceFile.AllowDrop = true;
-            this.tbSequenceFile.Location = new System.Drawing.Point(84, 65);
+            this.tbSequenceFile.Location = new System.Drawing.Point(100, 65);
             this.tbSequenceFile.Name = "tbSequenceFile";
             this.tbSequenceFile.Size = new System.Drawing.Size(229, 20);
             this.tbSequenceFile.TabIndex = 10;
@@ -166,7 +166,7 @@
             // 
             this.lbToneData.AllowDrop = true;
             this.lbToneData.FormattingEnabled = true;
-            this.lbToneData.Location = new System.Drawing.Point(84, 98);
+            this.lbToneData.Location = new System.Drawing.Point(100, 98);
             this.lbToneData.Name = "lbToneData";
             this.lbToneData.Size = new System.Drawing.Size(229, 95);
             this.lbToneData.TabIndex = 12;
@@ -197,7 +197,7 @@
             // tbSequenceCount
             // 
             this.tbSequenceCount.Enabled = false;
-            this.tbSequenceCount.Location = new System.Drawing.Point(319, 65);
+            this.tbSequenceCount.Location = new System.Drawing.Point(336, 65);
             this.tbSequenceCount.Name = "tbSequenceCount";
             this.tbSequenceCount.ReadOnly = true;
             this.tbSequenceCount.Size = new System.Drawing.Size(30, 20);

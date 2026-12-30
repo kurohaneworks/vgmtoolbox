@@ -107,7 +107,7 @@
             // sepIndexParameterLengthComboBox
             // 
             this.sepIndexParameterLengthComboBox.FormattingEnabled = true;
-            this.sepIndexParameterLengthComboBox.Location = new System.Drawing.Point(339, 132);
+            this.sepIndexParameterLengthComboBox.Location = new System.Drawing.Point(416, 132);
             this.sepIndexParameterLengthComboBox.Name = "sepIndexParameterLengthComboBox";
             this.sepIndexParameterLengthComboBox.Size = new System.Drawing.Size(41, 21);
             this.sepIndexParameterLengthComboBox.TabIndex = 8;
@@ -118,7 +118,7 @@
             // lblSepIndexParameterLength
             // 
             this.lblSepIndexParameterLength.AutoSize = true;
-            this.lblSepIndexParameterLength.Location = new System.Drawing.Point(219, 135);
+            this.lblSepIndexParameterLength.Location = new System.Drawing.Point(270, 135);
             this.lblSepIndexParameterLength.Name = "lblSepIndexParameterLength";
             this.lblSepIndexParameterLength.Size = new System.Drawing.Size(114, 13);
             this.lblSepIndexParameterLength.TabIndex = 7;
@@ -126,16 +126,16 @@
             // 
             // lblSepIndexOffset
             // 
-            this.lblSepIndexOffset.Location = new System.Drawing.Point(94, 103);
+            this.lblSepIndexOffset.Location = new System.Drawing.Point(100, 103);
             this.lblSepIndexOffset.Name = "lblSepIndexOffset";
-            this.lblSepIndexOffset.Size = new System.Drawing.Size(239, 26);
+            this.lblSepIndexOffset.Size = new System.Drawing.Size(300, 30);
             this.lblSepIndexOffset.TabIndex = 6;
             this.lblSepIndexOffset.Text = "Offset of SEQ Index for .minipsfs, use PSX offset. See stub source for value PARA" +
                 "M_SEQNUM.";
             // 
             // tbSepIndexOffset
             // 
-            this.tbSepIndexOffset.Location = new System.Drawing.Point(339, 100);
+            this.tbSepIndexOffset.Location = new System.Drawing.Point(416, 100);
             this.tbSepIndexOffset.Name = "tbSepIndexOffset";
             this.tbSepIndexOffset.Size = new System.Drawing.Size(80, 20);
             this.tbSepIndexOffset.TabIndex = 5;

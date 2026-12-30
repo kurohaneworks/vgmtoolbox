@@ -141,14 +141,14 @@
             // 
             // tbOutputFile
             // 
-            this.tbOutputFile.Location = new System.Drawing.Point(224, 16);
+            this.tbOutputFile.Location = new System.Drawing.Point(242, 16);
             this.tbOutputFile.Name = "tbOutputFile";
             this.tbOutputFile.Size = new System.Drawing.Size(249, 20);
             this.tbOutputFile.TabIndex = 4;
             // 
             // btnBrowseOutput
             // 
-            this.btnBrowseOutput.Location = new System.Drawing.Point(479, 16);
+            this.btnBrowseOutput.Location = new System.Drawing.Point(498, 16);
             this.btnBrowseOutput.Name = "btnBrowseOutput";
             this.btnBrowseOutput.Size = new System.Drawing.Size(25, 20);
             this.btnBrowseOutput.TabIndex = 5;
@@ -189,7 +189,7 @@
             // 
             // tbFileExtension
             // 
-            this.tbFileExtension.Location = new System.Drawing.Point(224, 39);
+            this.tbFileExtension.Location = new System.Drawing.Point(242, 39);
             this.tbFileExtension.Name = "tbFileExtension";
             this.tbFileExtension.Size = new System.Drawing.Size(100, 20);
             this.tbFileExtension.TabIndex = 9;
@@ -206,7 +206,7 @@
             // tbSourceFiles
             // 
             this.tbSourceFiles.AllowDrop = true;
-            this.tbSourceFiles.Location = new System.Drawing.Point(82, 18);
+            this.tbSourceFiles.Location = new System.Drawing.Point(96, 18);
             this.tbSourceFiles.Name = "tbSourceFiles";
             this.tbSourceFiles.Size = new System.Drawing.Size(359, 20);
             this.tbSourceFiles.TabIndex = 1;
@@ -215,7 +215,7 @@
             // 
             // btnBrowseSource
             // 
-            this.btnBrowseSource.Location = new System.Drawing.Point(447, 18);
+            this.btnBrowseSource.Location = new System.Drawing.Point(462, 18);
             this.btnBrowseSource.Name = "btnBrowseSource";
             this.btnBrowseSource.Size = new System.Drawing.Size(25, 20);
             this.btnBrowseSource.TabIndex = 2;
@@ -243,7 +243,7 @@
             // rbEndOfFile
             // 
             this.rbEndOfFile.AutoSize = true;
-            this.rbEndOfFile.Location = new System.Drawing.Point(217, 60);
+            this.rbEndOfFile.Location = new System.Drawing.Point(232, 60);
             this.rbEndOfFile.Name = "rbEndOfFile";
             this.rbEndOfFile.Size = new System.Drawing.Size(105, 17);
             this.rbEndOfFile.TabIndex = 6;
@@ -254,14 +254,14 @@
             // 
             // tbLength
             // 
-            this.tbLength.Location = new System.Drawing.Point(308, 36);
+            this.tbLength.Location = new System.Drawing.Point(334, 36);
             this.tbLength.Name = "tbLength";
             this.tbLength.Size = new System.Drawing.Size(128, 20);
             this.tbLength.TabIndex = 5;
             // 
             // tbEndAddress
             // 
-            this.tbEndAddress.Location = new System.Drawing.Point(308, 13);
+            this.tbEndAddress.Location = new System.Drawing.Point(334, 13);
             this.tbEndAddress.Name = "tbEndAddress";
             this.tbEndAddress.Size = new System.Drawing.Size(128, 20);
             this.tbEndAddress.TabIndex = 4;
@@ -269,7 +269,7 @@
             // rbLength
             // 
             this.rbLength.AutoSize = true;
-            this.rbLength.Location = new System.Drawing.Point(217, 37);
+            this.rbLength.Location = new System.Drawing.Point(232, 37);
             this.rbLength.Name = "rbLength";
             this.rbLength.Size = new System.Drawing.Size(58, 17);
             this.rbLength.TabIndex = 3;
@@ -281,7 +281,7 @@
             // rbEndAddress
             // 
             this.rbEndAddress.AutoSize = true;
-            this.rbEndAddress.Location = new System.Drawing.Point(217, 14);
+            this.rbEndAddress.Location = new System.Drawing.Point(232, 14);
             this.rbEndAddress.Name = "rbEndAddress";
             this.rbEndAddress.Size = new System.Drawing.Size(85, 17);
             this.rbEndAddress.TabIndex = 2;
@@ -292,7 +292,7 @@
             // 
             // tbStartAddress
             // 
-            this.tbStartAddress.Location = new System.Drawing.Point(82, 13);
+            this.tbStartAddress.Location = new System.Drawing.Point(92, 13);
             this.tbStartAddress.Name = "tbStartAddress";
             this.tbStartAddress.Size = new System.Drawing.Size(129, 20);
             this.tbStartAddress.TabIndex = 1;

@@ -159,7 +159,7 @@
             // btnRefresh
             // 
             this.btnRefresh.Image = global::VGMToolbox.Properties.Resources.Button_Refresh_16x16;
-            this.btnRefresh.Location = new System.Drawing.Point(507, 13);
+            this.btnRefresh.Location = new System.Drawing.Point(519, 13);
             this.btnRefresh.Name = "btnRefresh";
             this.btnRefresh.Size = new System.Drawing.Size(21, 21);
             this.btnRefresh.TabIndex = 7;
@@ -168,7 +168,7 @@
             // 
             // btnSavePreset
             // 
-            this.btnSavePreset.Location = new System.Drawing.Point(457, 13);
+            this.btnSavePreset.Location = new System.Drawing.Point(463, 13);
             this.btnSavePreset.Name = "btnSavePreset";
             this.btnSavePreset.Size = new System.Drawing.Size(48, 21);
             this.btnSavePreset.TabIndex = 6;
@@ -334,7 +334,7 @@
             this.grpPosFileMaker.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpPosFileMaker.Location = new System.Drawing.Point(0, 525);
             this.grpPosFileMaker.Name = "grpPosFileMaker";
-            this.grpPosFileMaker.Size = new System.Drawing.Size(834, 225);
+            this.grpPosFileMaker.Size = new System.Drawing.Size(834, 248);
             this.grpPosFileMaker.TabIndex = 4;
             this.grpPosFileMaker.TabStop = false;
             this.grpPosFileMaker.Text = "3. POS File Maker";
@@ -348,7 +348,7 @@
             this.grpPosEndOffset.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpPosEndOffset.Location = new System.Drawing.Point(3, 127);
             this.grpPosEndOffset.Name = "grpPosEndOffset";
-            this.grpPosEndOffset.Size = new System.Drawing.Size(828, 94);
+            this.grpPosEndOffset.Size = new System.Drawing.Size(828, 101);
             this.grpPosEndOffset.TabIndex = 2;
             this.grpPosEndOffset.TabStop = false;
             this.grpPosEndOffset.Text = "Loop Length Value";
@@ -356,7 +356,7 @@
             // rbLoopEndOffset
             // 
             this.rbLoopEndOffset.AutoSize = true;
-            this.rbLoopEndOffset.Location = new System.Drawing.Point(6, 44);
+            this.rbLoopEndOffset.Location = new System.Drawing.Point(6, 47);
             this.rbLoopEndOffset.Name = "rbLoopEndOffset";
             this.rbLoopEndOffset.Size = new System.Drawing.Size(125, 17);
             this.rbLoopEndOffset.TabIndex = 7;
@@ -368,17 +368,17 @@
             // loopEndValueOffsetDescription
             // 
             this.loopEndValueOffsetDescription.CalculationValue = "";
-            this.loopEndValueOffsetDescription.Location = new System.Drawing.Point(129, 40);
+            this.loopEndValueOffsetDescription.Location = new System.Drawing.Point(160, 43);
             this.loopEndValueOffsetDescription.Name = "loopEndValueOffsetDescription";
             this.loopEndValueOffsetDescription.OffsetByteOrder = "Little Endian";
             this.loopEndValueOffsetDescription.OffsetSize = "4";
             this.loopEndValueOffsetDescription.OffsetValue = "";
-            this.loopEndValueOffsetDescription.Size = new System.Drawing.Size(422, 52);
+            this.loopEndValueOffsetDescription.Size = new System.Drawing.Size(452, 52);
             this.loopEndValueOffsetDescription.TabIndex = 6;
             // 
             // tbLoopEndStatic
             // 
-            this.tbLoopEndStatic.Location = new System.Drawing.Point(180, 18);
+            this.tbLoopEndStatic.Location = new System.Drawing.Point(222, 18);
             this.tbLoopEndStatic.Name = "tbLoopEndStatic";
             this.tbLoopEndStatic.Size = new System.Drawing.Size(70, 20);
             this.tbLoopEndStatic.TabIndex = 5;
@@ -404,7 +404,7 @@
             this.grpPosStartOffset.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpPosStartOffset.Location = new System.Drawing.Point(3, 33);
             this.grpPosStartOffset.Name = "grpPosStartOffset";
-            this.grpPosStartOffset.Size = new System.Drawing.Size(828, 94);
+            this.grpPosStartOffset.Size = new System.Drawing.Size(828, 101);
             this.grpPosStartOffset.TabIndex = 1;
             this.grpPosStartOffset.TabStop = false;
             this.grpPosStartOffset.Text = "Loop Start Value";
@@ -412,7 +412,7 @@
             // rbLoopStartOffset
             // 
             this.rbLoopStartOffset.AutoSize = true;
-            this.rbLoopStartOffset.Location = new System.Drawing.Point(6, 44);
+            this.rbLoopStartOffset.Location = new System.Drawing.Point(6, 47);
             this.rbLoopStartOffset.Name = "rbLoopStartOffset";
             this.rbLoopStartOffset.Size = new System.Drawing.Size(114, 17);
             this.rbLoopStartOffset.TabIndex = 3;
@@ -424,17 +424,17 @@
             // loopStartValueOffsetDescription
             // 
             this.loopStartValueOffsetDescription.CalculationValue = "";
-            this.loopStartValueOffsetDescription.Location = new System.Drawing.Point(118, 40);
+            this.loopStartValueOffsetDescription.Location = new System.Drawing.Point(160, 43);
             this.loopStartValueOffsetDescription.Name = "loopStartValueOffsetDescription";
             this.loopStartValueOffsetDescription.OffsetByteOrder = "Little Endian";
             this.loopStartValueOffsetDescription.OffsetSize = "4";
             this.loopStartValueOffsetDescription.OffsetValue = "";
-            this.loopStartValueOffsetDescription.Size = new System.Drawing.Size(422, 52);
+            this.loopStartValueOffsetDescription.Size = new System.Drawing.Size(452, 52);
             this.loopStartValueOffsetDescription.TabIndex = 2;
             // 
             // tbLoopStartStatic
             // 
-            this.tbLoopStartStatic.Location = new System.Drawing.Point(169, 18);
+            this.tbLoopStartStatic.Location = new System.Drawing.Point(222, 18);
             this.tbLoopStartStatic.Name = "tbLoopStartStatic";
             this.tbLoopStartStatic.Size = new System.Drawing.Size(70, 20);
             this.tbLoopStartStatic.TabIndex = 1;
@@ -454,6 +454,7 @@
             // cbMakePosFile
             // 
             this.cbMakePosFile.AutoSize = true;
+            this.cbMakePosFile.Padding = new System.Windows.Forms.Padding(0, 0, 0, 4);
             this.cbMakePosFile.Dock = System.Windows.Forms.DockStyle.Top;
             this.cbMakePosFile.Location = new System.Drawing.Point(3, 16);
             this.cbMakePosFile.Name = "cbMakePosFile";
@@ -471,7 +472,7 @@
             this.grpRiffHeaderOptions.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpRiffHeaderOptions.Location = new System.Drawing.Point(0, 310);
             this.grpRiffHeaderOptions.Name = "grpRiffHeaderOptions";
-            this.grpRiffHeaderOptions.Size = new System.Drawing.Size(834, 215);
+            this.grpRiffHeaderOptions.Size = new System.Drawing.Size(834, 246);
             this.grpRiffHeaderOptions.TabIndex = 1;
             this.grpRiffHeaderOptions.TabStop = false;
             this.grpRiffHeaderOptions.Text = "2. RIFF Header Options";
@@ -486,14 +487,14 @@
             this.grpFrequency.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.grpFrequency.Location = new System.Drawing.Point(3, 35);
             this.grpFrequency.Name = "grpFrequency";
-            this.grpFrequency.Size = new System.Drawing.Size(828, 90);
+            this.grpFrequency.Size = new System.Drawing.Size(828, 98);
             this.grpFrequency.TabIndex = 10;
             this.grpFrequency.TabStop = false;
             this.grpFrequency.Text = "Frequency";
             // 
             // frequencyOffsetDescription
             // 
-            this.frequencyOffsetDescription.Location = new System.Drawing.Point(156, 40);
+            this.frequencyOffsetDescription.Location = new System.Drawing.Point(214, 43);
             this.frequencyOffsetDescription.Name = "frequencyOffsetDescription";
             this.frequencyOffsetDescription.OffsetByteOrder = "Little Endian";
             this.frequencyOffsetDescription.OffsetSize = "4";
@@ -504,7 +505,7 @@
             // rbFrequencyOffset
             // 
             this.rbFrequencyOffset.AutoSize = true;
-            this.rbFrequencyOffset.Location = new System.Drawing.Point(6, 45);
+            this.rbFrequencyOffset.Location = new System.Drawing.Point(6, 47);
             this.rbFrequencyOffset.Name = "rbFrequencyOffset";
             this.rbFrequencyOffset.Size = new System.Drawing.Size(151, 17);
             this.rbFrequencyOffset.TabIndex = 11;
@@ -528,7 +529,7 @@
             // comboRiffFrequency
             // 
             this.comboRiffFrequency.FormattingEnabled = true;
-            this.comboRiffFrequency.Location = new System.Drawing.Point(156, 18);
+            this.comboRiffFrequency.Location = new System.Drawing.Point(214, 18);
             this.comboRiffFrequency.Name = "comboRiffFrequency";
             this.comboRiffFrequency.Size = new System.Drawing.Size(77, 21);
             this.comboRiffFrequency.TabIndex = 1;
@@ -536,7 +537,7 @@
             // rbGetFrequencyFromRiff
             // 
             this.rbGetFrequencyFromRiff.AutoSize = true;
-            this.rbGetFrequencyFromRiff.Location = new System.Drawing.Point(6, 68);
+            this.rbGetFrequencyFromRiff.Location = new System.Drawing.Point(6, 74);
             this.rbGetFrequencyFromRiff.Name = "rbGetFrequencyFromRiff";
             this.rbGetFrequencyFromRiff.Size = new System.Drawing.Size(185, 17);
             this.rbGetFrequencyFromRiff.TabIndex = 6;
@@ -555,14 +556,14 @@
             this.grpChannels.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.grpChannels.Location = new System.Drawing.Point(3, 125);
             this.grpChannels.Name = "grpChannels";
-            this.grpChannels.Size = new System.Drawing.Size(828, 87);
+            this.grpChannels.Size = new System.Drawing.Size(828, 98);
             this.grpChannels.TabIndex = 9;
             this.grpChannels.TabStop = false;
             this.grpChannels.Text = "Channels";
             // 
             // numberOfChannelsOffsetDescription
             // 
-            this.numberOfChannelsOffsetDescription.Location = new System.Drawing.Point(184, 39);
+            this.numberOfChannelsOffsetDescription.Location = new System.Drawing.Point(214, 43);
             this.numberOfChannelsOffsetDescription.Name = "numberOfChannelsOffsetDescription";
             this.numberOfChannelsOffsetDescription.OffsetByteOrder = "Little Endian";
             this.numberOfChannelsOffsetDescription.OffsetSize = "4";
@@ -573,7 +574,7 @@
             // rbNumberOfChannelsOffset
             // 
             this.rbNumberOfChannelsOffset.AutoSize = true;
-            this.rbNumberOfChannelsOffset.Location = new System.Drawing.Point(6, 44);
+            this.rbNumberOfChannelsOffset.Location = new System.Drawing.Point(6, 47);
             this.rbNumberOfChannelsOffset.Name = "rbNumberOfChannelsOffset";
             this.rbNumberOfChannelsOffset.Size = new System.Drawing.Size(174, 17);
             this.rbNumberOfChannelsOffset.TabIndex = 13;
@@ -597,7 +598,7 @@
             // rbGetChannelsFromRiff
             // 
             this.rbGetChannelsFromRiff.AutoSize = true;
-            this.rbGetChannelsFromRiff.Location = new System.Drawing.Point(6, 65);
+            this.rbGetChannelsFromRiff.Location = new System.Drawing.Point(6, 74);
             this.rbGetChannelsFromRiff.Name = "rbGetChannelsFromRiff";
             this.rbGetChannelsFromRiff.Size = new System.Drawing.Size(179, 17);
             this.rbGetChannelsFromRiff.TabIndex = 7;
@@ -609,7 +610,7 @@
             // comboRiffChannels
             // 
             this.comboRiffChannels.FormattingEnabled = true;
-            this.comboRiffChannels.Location = new System.Drawing.Point(184, 18);
+            this.comboRiffChannels.Location = new System.Drawing.Point(214, 18);
             this.comboRiffChannels.Name = "comboRiffChannels";
             this.comboRiffChannels.Size = new System.Drawing.Size(77, 21);
             this.comboRiffChannels.TabIndex = 3;
@@ -640,7 +641,7 @@
             this.grpXmaParseOptions.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpXmaParseOptions.Location = new System.Drawing.Point(0, 0);
             this.grpXmaParseOptions.Name = "grpXmaParseOptions";
-            this.grpXmaParseOptions.Size = new System.Drawing.Size(834, 310);
+            this.grpXmaParseOptions.Size = new System.Drawing.Size(834, 337);
             this.grpXmaParseOptions.TabIndex = 0;
             this.grpXmaParseOptions.TabStop = false;
             this.grpXmaParseOptions.Text = "1. xma_parse Options";
@@ -655,7 +656,7 @@
             this.grpStartOffset.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.grpStartOffset.Location = new System.Drawing.Point(3, 61);
             this.grpStartOffset.Name = "grpStartOffset";
-            this.grpStartOffset.Size = new System.Drawing.Size(828, 86);
+            this.grpStartOffset.Size = new System.Drawing.Size(828, 98);
             this.grpStartOffset.TabIndex = 13;
             this.grpStartOffset.TabStop = false;
             this.grpStartOffset.Text = "Start Offset";
@@ -663,7 +664,7 @@
             // rbStartOffsetIsAfterRiff
             // 
             this.rbStartOffsetIsAfterRiff.AutoSize = true;
-            this.rbStartOffsetIsAfterRiff.Location = new System.Drawing.Point(6, 65);
+            this.rbStartOffsetIsAfterRiff.Location = new System.Drawing.Point(6, 74);
             this.rbStartOffsetIsAfterRiff.Name = "rbStartOffsetIsAfterRiff";
             this.rbStartOffsetIsAfterRiff.Size = new System.Drawing.Size(185, 17);
             this.rbStartOffsetIsAfterRiff.TabIndex = 7;
@@ -674,7 +675,7 @@
             // 
             // XmaParseStartOffsetOffsetDescription
             // 
-            this.XmaParseStartOffsetOffsetDescription.Location = new System.Drawing.Point(136, 39);
+            this.XmaParseStartOffsetOffsetDescription.Location = new System.Drawing.Point(160, 43);
             this.XmaParseStartOffsetOffsetDescription.Name = "XmaParseStartOffsetOffsetDescription";
             this.XmaParseStartOffsetOffsetDescription.OffsetByteOrder = "Little Endian";
             this.XmaParseStartOffsetOffsetDescription.OffsetSize = "4";
@@ -685,7 +686,7 @@
             // rbXmaParseStartOffsetOffset
             // 
             this.rbXmaParseStartOffsetOffset.AutoSize = true;
-            this.rbXmaParseStartOffsetOffset.Location = new System.Drawing.Point(6, 42);
+            this.rbXmaParseStartOffsetOffset.Location = new System.Drawing.Point(6, 47);
             this.rbXmaParseStartOffsetOffset.Name = "rbXmaParseStartOffsetOffset";
             this.rbXmaParseStartOffsetOffset.Size = new System.Drawing.Size(123, 17);
             this.rbXmaParseStartOffsetOffset.TabIndex = 5;
@@ -708,7 +709,7 @@
             // 
             // tbXmaParseStartOffset
             // 
-            this.tbXmaParseStartOffset.Location = new System.Drawing.Point(136, 18);
+            this.tbXmaParseStartOffset.Location = new System.Drawing.Point(160, 18);
             this.tbXmaParseStartOffset.Name = "tbXmaParseStartOffset";
             this.tbXmaParseStartOffset.Size = new System.Drawing.Size(70, 20);
             this.tbXmaParseStartOffset.TabIndex = 3;
@@ -722,14 +723,14 @@
             this.grpBlockSize.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.grpBlockSize.Location = new System.Drawing.Point(3, 147);
             this.grpBlockSize.Name = "grpBlockSize";
-            this.grpBlockSize.Size = new System.Drawing.Size(828, 69);
+            this.grpBlockSize.Size = new System.Drawing.Size(828, 72);
             this.grpBlockSize.TabIndex = 12;
             this.grpBlockSize.TabStop = false;
             this.grpBlockSize.Text = "Block Size";
             // 
             // XmaParseBlockSizeOffsetDescription
             // 
-            this.XmaParseBlockSizeOffsetDescription.Location = new System.Drawing.Point(136, 40);
+            this.XmaParseBlockSizeOffsetDescription.Location = new System.Drawing.Point(160, 43);
             this.XmaParseBlockSizeOffsetDescription.Name = "XmaParseBlockSizeOffsetDescription";
             this.XmaParseBlockSizeOffsetDescription.OffsetByteOrder = "Little Endian";
             this.XmaParseBlockSizeOffsetDescription.OffsetSize = "4";
@@ -740,7 +741,7 @@
             // rbXmaParseBlockSizeOffset
             // 
             this.rbXmaParseBlockSizeOffset.AutoSize = true;
-            this.rbXmaParseBlockSizeOffset.Location = new System.Drawing.Point(6, 45);
+            this.rbXmaParseBlockSizeOffset.Location = new System.Drawing.Point(6, 47);
             this.rbXmaParseBlockSizeOffset.Name = "rbXmaParseBlockSizeOffset";
             this.rbXmaParseBlockSizeOffset.Size = new System.Drawing.Size(128, 17);
             this.rbXmaParseBlockSizeOffset.TabIndex = 3;
@@ -763,7 +764,7 @@
             // 
             // tbXmaParseBlockSize
             // 
-            this.tbXmaParseBlockSize.Location = new System.Drawing.Point(136, 18);
+            this.tbXmaParseBlockSize.Location = new System.Drawing.Point(160, 18);
             this.tbXmaParseBlockSize.Name = "tbXmaParseBlockSize";
             this.tbXmaParseBlockSize.Size = new System.Drawing.Size(70, 20);
             this.tbXmaParseBlockSize.TabIndex = 5;
@@ -778,7 +779,7 @@
             this.grpXmaParseDataSize.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.grpXmaParseDataSize.Location = new System.Drawing.Point(3, 216);
             this.grpXmaParseDataSize.Name = "grpXmaParseDataSize";
-            this.grpXmaParseDataSize.Size = new System.Drawing.Size(828, 91);
+            this.grpXmaParseDataSize.Size = new System.Drawing.Size(828, 98);
             this.grpXmaParseDataSize.TabIndex = 11;
             this.grpXmaParseDataSize.TabStop = false;
             this.grpXmaParseDataSize.Text = "Data Size";
@@ -786,7 +787,7 @@
             // rbGetDataSizeFromRiff
             // 
             this.rbGetDataSizeFromRiff.AutoSize = true;
-            this.rbGetDataSizeFromRiff.Location = new System.Drawing.Point(6, 67);
+            this.rbGetDataSizeFromRiff.Location = new System.Drawing.Point(6, 74);
             this.rbGetDataSizeFromRiff.Name = "rbGetDataSizeFromRiff";
             this.rbGetDataSizeFromRiff.Size = new System.Drawing.Size(178, 17);
             this.rbGetDataSizeFromRiff.TabIndex = 11;
@@ -797,7 +798,7 @@
             // 
             // XmaParseDataSizeOffsetDescription
             // 
-            this.XmaParseDataSizeOffsetDescription.Location = new System.Drawing.Point(136, 40);
+            this.XmaParseDataSizeOffsetDescription.Location = new System.Drawing.Point(160, 43);
             this.XmaParseDataSizeOffsetDescription.Name = "XmaParseDataSizeOffsetDescription";
             this.XmaParseDataSizeOffsetDescription.OffsetByteOrder = "Little Endian";
             this.XmaParseDataSizeOffsetDescription.OffsetSize = "4";
@@ -808,7 +809,7 @@
             // rbXmaParseDataSizeOffset
             // 
             this.rbXmaParseDataSizeOffset.AutoSize = true;
-            this.rbXmaParseDataSizeOffset.Location = new System.Drawing.Point(6, 44);
+            this.rbXmaParseDataSizeOffset.Location = new System.Drawing.Point(6, 47);
             this.rbXmaParseDataSizeOffset.Name = "rbXmaParseDataSizeOffset";
             this.rbXmaParseDataSizeOffset.Size = new System.Drawing.Size(124, 17);
             this.rbXmaParseDataSizeOffset.TabIndex = 1;
@@ -831,7 +832,7 @@
             // 
             // tbXmaParseDataSize
             // 
-            this.tbXmaParseDataSize.Location = new System.Drawing.Point(136, 18);
+            this.tbXmaParseDataSize.Location = new System.Drawing.Point(160, 18);
             this.tbXmaParseDataSize.Name = "tbXmaParseDataSize";
             this.tbXmaParseDataSize.Size = new System.Drawing.Size(70, 20);
             this.tbXmaParseDataSize.TabIndex = 9;
@@ -839,7 +840,7 @@
             // cbXmaParseIgnoreErrors
             // 
             this.cbXmaParseIgnoreErrors.AutoSize = true;
-            this.cbXmaParseIgnoreErrors.Location = new System.Drawing.Point(315, 36);
+            this.cbXmaParseIgnoreErrors.Location = new System.Drawing.Point(345, 36);
             this.cbXmaParseIgnoreErrors.Name = "cbXmaParseIgnoreErrors";
             this.cbXmaParseIgnoreErrors.Size = new System.Drawing.Size(86, 17);
             this.cbXmaParseIgnoreErrors.TabIndex = 10;
@@ -849,7 +850,7 @@
             // cbXmaParseDoRebuild
             // 
             this.cbXmaParseDoRebuild.AutoSize = true;
-            this.cbXmaParseDoRebuild.Location = new System.Drawing.Point(148, 36);
+            this.cbXmaParseDoRebuild.Location = new System.Drawing.Point(156, 43);
             this.cbXmaParseDoRebuild.Name = "cbXmaParseDoRebuild";
             this.cbXmaParseDoRebuild.Size = new System.Drawing.Size(161, 17);
             this.cbXmaParseDoRebuild.TabIndex = 7;
@@ -870,7 +871,7 @@
             // comboXmaParseInputType
             // 
             this.comboXmaParseInputType.FormattingEnabled = true;
-            this.comboXmaParseInputType.Location = new System.Drawing.Point(86, 36);
+            this.comboXmaParseInputType.Location = new System.Drawing.Point(90, 41);
             this.comboXmaParseInputType.Name = "comboXmaParseInputType";
             this.comboXmaParseInputType.Size = new System.Drawing.Size(50, 21);
             this.comboXmaParseInputType.TabIndex = 1;
@@ -880,7 +881,7 @@
             // lblXmaParseInputType
             // 
             this.lblXmaParseInputType.AutoSize = true;
-            this.lblXmaParseInputType.Location = new System.Drawing.Point(20, 39);
+            this.lblXmaParseInputType.Location = new System.Drawing.Point(20, 44);
             this.lblXmaParseInputType.Name = "lblXmaParseInputType";
             this.lblXmaParseInputType.Size = new System.Drawing.Size(57, 13);
             this.lblXmaParseInputType.TabIndex = 0;

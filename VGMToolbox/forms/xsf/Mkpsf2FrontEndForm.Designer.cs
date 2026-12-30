@@ -249,7 +249,7 @@
             // lblVolume
             // 
             this.lblVolume.AutoSize = true;
-            this.lblVolume.Location = new System.Drawing.Point(233, 15);
+            this.lblVolume.Location = new System.Drawing.Point(250, 15);
             this.lblVolume.Name = "lblVolume";
             this.lblVolume.Size = new System.Drawing.Size(42, 13);
             this.lblVolume.TabIndex = 9;
@@ -257,7 +257,7 @@
             // 
             // tbVolume
             // 
-            this.tbVolume.Location = new System.Drawing.Point(281, 11);
+            this.tbVolume.Location = new System.Drawing.Point(300, 11);
             this.tbVolume.MaxLength = 3;
             this.tbVolume.Name = "tbVolume";
             this.tbVolume.Size = new System.Drawing.Size(36, 20);
@@ -265,7 +265,7 @@
             // 
             // tbTempo
             // 
-            this.tbTempo.Location = new System.Drawing.Point(49, 43);
+            this.tbTempo.Location = new System.Drawing.Point(58, 43);
             this.tbTempo.MaxLength = 5;
             this.tbTempo.Name = "tbTempo";
             this.tbTempo.Size = new System.Drawing.Size(50, 20);
@@ -282,7 +282,7 @@
             // 
             // tbTickInterval
             // 
-            this.tbTickInterval.Location = new System.Drawing.Point(174, 43);
+            this.tbTickInterval.Location = new System.Drawing.Point(190, 43);
             this.tbTickInterval.MaxLength = 4;
             this.tbTickInterval.Name = "tbTickInterval";
             this.tbTickInterval.Size = new System.Drawing.Size(47, 20);
@@ -291,7 +291,7 @@
             // lblTickInterval
             // 
             this.lblTickInterval.AutoSize = true;
-            this.lblTickInterval.Location = new System.Drawing.Point(102, 47);
+            this.lblTickInterval.Location = new System.Drawing.Point(116, 47);
             this.lblTickInterval.Name = "lblTickInterval";
             this.lblTickInterval.Size = new System.Drawing.Size(66, 13);
             this.lblTickInterval.TabIndex = 4;
@@ -299,7 +299,7 @@
             // 
             // tbDepth
             // 
-            this.tbDepth.Location = new System.Drawing.Point(174, 12);
+            this.tbDepth.Location = new System.Drawing.Point(190, 12);
             this.tbDepth.MaxLength = 5;
             this.tbDepth.Name = "tbDepth";
             this.tbDepth.Size = new System.Drawing.Size(47, 20);
@@ -308,7 +308,7 @@
             // lblDepth
             // 
             this.lblDepth.AutoSize = true;
-            this.lblDepth.Location = new System.Drawing.Point(102, 18);
+            this.lblDepth.Location = new System.Drawing.Point(116, 18);
             this.lblDepth.Name = "lblDepth";
             this.lblDepth.Size = new System.Drawing.Size(36, 13);
             this.lblDepth.TabIndex = 2;
@@ -325,7 +325,7 @@
             // 
             // tbReverb
             // 
-            this.tbReverb.Location = new System.Drawing.Point(49, 15);
+            this.tbReverb.Location = new System.Drawing.Point(58, 15);
             this.tbReverb.MaxLength = 1;
             this.tbReverb.Name = "tbReverb";
             this.tbReverb.Size = new System.Drawing.Size(19, 20);

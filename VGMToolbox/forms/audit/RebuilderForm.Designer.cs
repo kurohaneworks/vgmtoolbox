@@ -134,7 +134,7 @@
             // lblRebuilder_SourceDir
             // 
             this.lblRebuilder_SourceDir.AutoSize = true;
-            this.lblRebuilder_SourceDir.Location = new System.Drawing.Point(3, 18);
+            this.lblRebuilder_SourceDir.Location = new System.Drawing.Point(3, 15);
             this.lblRebuilder_SourceDir.Name = "lblRebuilder_SourceDir";
             this.lblRebuilder_SourceDir.Size = new System.Drawing.Size(41, 13);
             this.lblRebuilder_SourceDir.TabIndex = 1;
@@ -185,7 +185,7 @@
             this.grpRebuilder_Options.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpRebuilder_Options.Location = new System.Drawing.Point(0, 163);
             this.grpRebuilder_Options.Name = "grpRebuilder_Options";
-            this.grpRebuilder_Options.Size = new System.Drawing.Size(868, 79);
+            this.grpRebuilder_Options.Size = new System.Drawing.Size(868, 90);
             this.grpRebuilder_Options.TabIndex = 5;
             this.grpRebuilder_Options.TabStop = false;
             this.grpRebuilder_Options.Text = "Options";
@@ -193,7 +193,7 @@
             // cbRebuilder_ScanOnly
             // 
             this.cbRebuilder_ScanOnly.AutoSize = true;
-            this.cbRebuilder_ScanOnly.Location = new System.Drawing.Point(6, 56);
+            this.cbRebuilder_ScanOnly.Location = new System.Drawing.Point(6, 65);
             this.cbRebuilder_ScanOnly.Name = "cbRebuilder_ScanOnly";
             this.cbRebuilder_ScanOnly.Size = new System.Drawing.Size(210, 17);
             this.cbRebuilder_ScanOnly.TabIndex = 4;
@@ -204,7 +204,7 @@
             // cbRebuilder_CompressOutput
             // 
             this.cbRebuilder_CompressOutput.AutoSize = true;
-            this.cbRebuilder_CompressOutput.Location = new System.Drawing.Point(191, 17);
+            this.cbRebuilder_CompressOutput.Location = new System.Drawing.Point(234, 19);
             this.cbRebuilder_CompressOutput.Name = "cbRebuilder_CompressOutput";
             this.cbRebuilder_CompressOutput.Size = new System.Drawing.Size(107, 17);
             this.cbRebuilder_CompressOutput.TabIndex = 3;
@@ -215,7 +215,7 @@
             // cbRebuilder_Overwrite
             // 
             this.cbRebuilder_Overwrite.AutoSize = true;
-            this.cbRebuilder_Overwrite.Location = new System.Drawing.Point(6, 37);
+            this.cbRebuilder_Overwrite.Location = new System.Drawing.Point(6, 42);
             this.cbRebuilder_Overwrite.Name = "cbRebuilder_Overwrite";
             this.cbRebuilder_Overwrite.Size = new System.Drawing.Size(180, 17);
             this.cbRebuilder_Overwrite.TabIndex = 1;

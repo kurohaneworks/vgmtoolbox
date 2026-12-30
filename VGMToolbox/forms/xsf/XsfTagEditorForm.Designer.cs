@@ -301,22 +301,22 @@
             this.grpTrackTags.Controls.Add(this.lblLength);
             this.grpTrackTags.Location = new System.Drawing.Point(238, 208);
             this.grpTrackTags.Name = "grpTrackTags";
-            this.grpTrackTags.Size = new System.Drawing.Size(287, 64);
+            this.grpTrackTags.Size = new System.Drawing.Size(300, 64);
             this.grpTrackTags.TabIndex = 18;
             this.grpTrackTags.TabStop = false;
             this.grpTrackTags.Text = "Track Tags";
             // 
             // tbVolume
             // 
-            this.tbVolume.Location = new System.Drawing.Point(231, 39);
+            this.tbVolume.Location = new System.Drawing.Point(245, 39);
             this.tbVolume.Name = "tbVolume";
-            this.tbVolume.Size = new System.Drawing.Size(47, 20);
+            this.tbVolume.Size = new System.Drawing.Size(40, 20);
             this.tbVolume.TabIndex = 18;
             // 
             // lblVolume
             // 
             this.lblVolume.AutoSize = true;
-            this.lblVolume.Location = new System.Drawing.Point(186, 42);
+            this.lblVolume.Location = new System.Drawing.Point(193, 42);
             this.lblVolume.Name = "lblVolume";
             this.lblVolume.Size = new System.Drawing.Size(42, 13);
             this.lblVolume.TabIndex = 17;
@@ -324,15 +324,15 @@
             // 
             // tbFade
             // 
-            this.tbFade.Location = new System.Drawing.Point(144, 39);
+            this.tbFade.Location = new System.Drawing.Point(149, 39);
             this.tbFade.Name = "tbFade";
-            this.tbFade.Size = new System.Drawing.Size(38, 20);
+            this.tbFade.Size = new System.Drawing.Size(36, 20);
             this.tbFade.TabIndex = 16;
             // 
             // lblFade
             // 
             this.lblFade.AutoSize = true;
-            this.lblFade.Location = new System.Drawing.Point(111, 42);
+            this.lblFade.Location = new System.Drawing.Point(114, 42);
             this.lblFade.Name = "lblFade";
             this.lblFade.Size = new System.Drawing.Size(31, 13);
             this.lblFade.TabIndex = 17;
@@ -404,7 +404,7 @@
             // cbDeleteEmpty
             // 
             this.cbDeleteEmpty.AutoSize = true;
-            this.cbDeleteEmpty.Location = new System.Drawing.Point(238, 338);
+            this.cbDeleteEmpty.Location = new System.Drawing.Point(268, 338);
             this.cbDeleteEmpty.Name = "cbDeleteEmpty";
             this.cbDeleteEmpty.Size = new System.Drawing.Size(265, 17);
             this.cbDeleteEmpty.TabIndex = 23;
@@ -436,9 +436,9 @@
             // cbAddToBatchFile
             // 
             this.cbAddToBatchFile.CheckAlign = System.Drawing.ContentAlignment.TopLeft;
-            this.cbAddToBatchFile.Location = new System.Drawing.Point(238, 361);
+            this.cbAddToBatchFile.Location = new System.Drawing.Point(268, 361);
             this.cbAddToBatchFile.Name = "cbAddToBatchFile";
-            this.cbAddToBatchFile.Size = new System.Drawing.Size(278, 36);
+            this.cbAddToBatchFile.Size = new System.Drawing.Size(350, 44);
             this.cbAddToBatchFile.TabIndex = 24;
             this.cbAddToBatchFile.Text = "Build psfpoint.exe batch file for all values in changed files (S98v3 not supporte" +
                 "d).";
@@ -474,7 +474,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.ClientSize = new System.Drawing.Size(867, 445);
+            this.ClientSize = new System.Drawing.Size(867, 590);
             this.Controls.Add(this.cbRemoveBrackets);
             this.Controls.Add(this.cbAddToBatchFile);
             this.Controls.Add(this.cbGenerateTitleFromFilename);

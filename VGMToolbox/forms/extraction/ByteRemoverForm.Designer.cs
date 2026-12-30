@@ -89,14 +89,14 @@
             // 
             // tbEndAddress
             // 
-            this.tbEndAddress.Location = new System.Drawing.Point(274, 13);
+            this.tbEndAddress.Location = new System.Drawing.Point(296, 13);
             this.tbEndAddress.Name = "tbEndAddress";
             this.tbEndAddress.Size = new System.Drawing.Size(75, 20);
             this.tbEndAddress.TabIndex = 6;
             // 
             // tbLength
             // 
-            this.tbLength.Location = new System.Drawing.Point(274, 36);
+            this.tbLength.Location = new System.Drawing.Point(296, 36);
             this.tbLength.Name = "tbLength";
             this.tbLength.Size = new System.Drawing.Size(75, 20);
             this.tbLength.TabIndex = 5;
@@ -104,7 +104,7 @@
             // rbCutToEof
             // 
             this.rbCutToEof.AutoSize = true;
-            this.rbCutToEof.Location = new System.Drawing.Point(163, 60);
+            this.rbCutToEof.Location = new System.Drawing.Point(180, 60);
             this.rbCutToEof.Name = "rbCutToEof";
             this.rbCutToEof.Size = new System.Drawing.Size(105, 17);
             this.rbCutToEof.TabIndex = 4;
@@ -115,7 +115,7 @@
             // rbLength
             // 
             this.rbLength.AutoSize = true;
-            this.rbLength.Location = new System.Drawing.Point(163, 37);
+            this.rbLength.Location = new System.Drawing.Point(180, 37);
             this.rbLength.Name = "rbLength";
             this.rbLength.Size = new System.Drawing.Size(58, 17);
             this.rbLength.TabIndex = 3;
@@ -127,7 +127,7 @@
             // rbEndAddress
             // 
             this.rbEndAddress.AutoSize = true;
-            this.rbEndAddress.Location = new System.Drawing.Point(163, 14);
+            this.rbEndAddress.Location = new System.Drawing.Point(180, 14);
             this.rbEndAddress.Name = "rbEndAddress";
             this.rbEndAddress.Size = new System.Drawing.Size(85, 17);
             this.rbEndAddress.TabIndex = 2;
@@ -138,7 +138,7 @@
             // 
             // tbStartAddress
             // 
-            this.tbStartAddress.Location = new System.Drawing.Point(82, 13);
+            this.tbStartAddress.Location = new System.Drawing.Point(92, 13);
             this.tbStartAddress.Name = "tbStartAddress";
             this.tbStartAddress.Size = new System.Drawing.Size(75, 20);
             this.tbStartAddress.TabIndex = 1;

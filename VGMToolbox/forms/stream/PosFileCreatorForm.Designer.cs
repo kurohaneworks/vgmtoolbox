@@ -125,7 +125,7 @@
             this.grpLoopStart.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpLoopStart.Location = new System.Drawing.Point(0, 94);
             this.grpLoopStart.Name = "grpLoopStart";
-            this.grpLoopStart.Size = new System.Drawing.Size(986, 269);
+            this.grpLoopStart.Size = new System.Drawing.Size(986, 286);
             this.grpLoopStart.TabIndex = 7;
             this.grpLoopStart.TabStop = false;
             this.grpLoopStart.Text = "Loop Start";
@@ -133,7 +133,7 @@
             // rbLoopStartByteStringOffset
             // 
             this.rbLoopStartByteStringOffset.AutoSize = true;
-            this.rbLoopStartByteStringOffset.Location = new System.Drawing.Point(9, 179);
+            this.rbLoopStartByteStringOffset.Location = new System.Drawing.Point(6, 193);
             this.rbLoopStartByteStringOffset.Name = "rbLoopStartByteStringOffset";
             this.rbLoopStartByteStringOffset.Size = new System.Drawing.Size(96, 17);
             this.rbLoopStartByteStringOffset.TabIndex = 12;
@@ -145,7 +145,7 @@
             // rbLoopStartRiffOffset
             // 
             this.rbLoopStartRiffOffset.AutoSize = true;
-            this.rbLoopStartRiffOffset.Location = new System.Drawing.Point(6, 96);
+            this.rbLoopStartRiffOffset.Location = new System.Drawing.Point(6, 104);
             this.rbLoopStartRiffOffset.Name = "rbLoopStartRiffOffset";
             this.rbLoopStartRiffOffset.Size = new System.Drawing.Size(96, 17);
             this.rbLoopStartRiffOffset.TabIndex = 11;
@@ -157,7 +157,7 @@
             // rbLoopStartOffset
             // 
             this.rbLoopStartOffset.AutoSize = true;
-            this.rbLoopStartOffset.Location = new System.Drawing.Point(6, 42);
+            this.rbLoopStartOffset.Location = new System.Drawing.Point(6, 46);
             this.rbLoopStartOffset.Name = "rbLoopStartOffset";
             this.rbLoopStartOffset.Size = new System.Drawing.Size(84, 17);
             this.rbLoopStartOffset.TabIndex = 9;
@@ -168,7 +168,7 @@
             // 
             // tbLoopStartStatic
             // 
-            this.tbLoopStartStatic.Location = new System.Drawing.Point(165, 16);
+            this.tbLoopStartStatic.Location = new System.Drawing.Point(188, 16);
             this.tbLoopStartStatic.Name = "tbLoopStartStatic";
             this.tbLoopStartStatic.Size = new System.Drawing.Size(100, 20);
             this.tbLoopStartStatic.TabIndex = 8;
@@ -199,7 +199,7 @@
             this.grpLoopEnd.Dock = System.Windows.Forms.DockStyle.Top;
             this.grpLoopEnd.Location = new System.Drawing.Point(0, 363);
             this.grpLoopEnd.Name = "grpLoopEnd";
-            this.grpLoopEnd.Size = new System.Drawing.Size(986, 311);
+            this.grpLoopEnd.Size = new System.Drawing.Size(986, 326);
             this.grpLoopEnd.TabIndex = 8;
             this.grpLoopEnd.TabStop = false;
             this.grpLoopEnd.Text = "Loop End/Loop Length";
@@ -219,7 +219,7 @@
             // rbLoopLength
             // 
             this.rbLoopLength.AutoSize = true;
-            this.rbLoopLength.Location = new System.Drawing.Point(83, 19);
+            this.rbLoopLength.Location = new System.Drawing.Point(98, 19);
             this.rbLoopLength.Name = "rbLoopLength";
             this.rbLoopLength.Size = new System.Drawing.Size(85, 17);
             this.rbLoopLength.TabIndex = 1;
@@ -241,7 +241,7 @@
             // rbLoopEndRiffOffset
             // 
             this.rbLoopEndRiffOffset.AutoSize = true;
-            this.rbLoopEndRiffOffset.Location = new System.Drawing.Point(6, 136);
+            this.rbLoopEndRiffOffset.Location = new System.Drawing.Point(6, 144);
             this.rbLoopEndRiffOffset.Name = "rbLoopEndRiffOffset";
             this.rbLoopEndRiffOffset.Size = new System.Drawing.Size(93, 17);
             this.rbLoopEndRiffOffset.TabIndex = 11;
@@ -253,7 +253,7 @@
             // rbLoopEndOffset
             // 
             this.rbLoopEndOffset.AutoSize = true;
-            this.rbLoopEndOffset.Location = new System.Drawing.Point(6, 82);
+            this.rbLoopEndOffset.Location = new System.Drawing.Point(6, 86);
             this.rbLoopEndOffset.Name = "rbLoopEndOffset";
             this.rbLoopEndOffset.Size = new System.Drawing.Size(81, 17);
             this.rbLoopEndOffset.TabIndex = 9;
@@ -264,7 +264,7 @@
             // 
             // tbLoopEndStatic
             // 
-            this.tbLoopEndStatic.Location = new System.Drawing.Point(165, 56);
+            this.tbLoopEndStatic.Location = new System.Drawing.Point(188, 56);
             this.tbLoopEndStatic.Name = "tbLoopEndStatic";
             this.tbLoopEndStatic.Size = new System.Drawing.Size(100, 20);
             this.tbLoopEndStatic.TabIndex = 8;
@@ -334,7 +334,7 @@
             // cbLoopShiftPredictShift
             // 
             this.cbLoopShiftPredictShift.AutoSize = true;
-            this.cbLoopShiftPredictShift.Location = new System.Drawing.Point(232, 42);
+            this.cbLoopShiftPredictShift.Location = new System.Drawing.Point(265, 42);
             this.cbLoopShiftPredictShift.Name = "cbLoopShiftPredictShift";
             this.cbLoopShiftPredictShift.Size = new System.Drawing.Size(129, 17);
             this.cbLoopShiftPredictShift.TabIndex = 5;
@@ -355,7 +355,7 @@
             // 
             // tbLoopShiftStatic
             // 
-            this.tbLoopShiftStatic.Location = new System.Drawing.Point(81, 18);
+            this.tbLoopShiftStatic.Location = new System.Drawing.Point(96, 18);
             this.tbLoopShiftStatic.Name = "tbLoopShiftStatic";
             this.tbLoopShiftStatic.Size = new System.Drawing.Size(49, 20);
             this.tbLoopShiftStatic.TabIndex = 1;
@@ -388,7 +388,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(275, 16);
+            this.label3.Location = new System.Drawing.Point(300, 16);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(233, 13);
             this.label3.TabIndex = 5;
@@ -396,7 +396,7 @@
             // 
             // tbOutputFileMask
             // 
-            this.tbOutputFileMask.Location = new System.Drawing.Point(96, 13);
+            this.tbOutputFileMask.Location = new System.Drawing.Point(114, 13);
             this.tbOutputFileMask.Name = "tbOutputFileMask";
             this.tbOutputFileMask.Size = new System.Drawing.Size(169, 20);
             this.tbOutputFileMask.TabIndex = 1;
@@ -413,7 +413,7 @@
             // rbLoopEndByteStringOffset
             // 
             this.rbLoopEndByteStringOffset.AutoSize = true;
-            this.rbLoopEndByteStringOffset.Location = new System.Drawing.Point(6, 219);
+            this.rbLoopEndByteStringOffset.Location = new System.Drawing.Point(6, 233);
             this.rbLoopEndByteStringOffset.Name = "rbLoopEndByteStringOffset";
             this.rbLoopEndByteStringOffset.Size = new System.Drawing.Size(93, 17);
             this.rbLoopEndByteStringOffset.TabIndex = 14;
@@ -425,67 +425,67 @@
             // LoopEndByteSearchCalculatingOffsetDescriptionControl
             // 
             this.LoopEndByteSearchCalculatingOffsetDescriptionControl.CalculationValue = "";
-            this.LoopEndByteSearchCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(95, 214);
+            this.LoopEndByteSearchCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(132, 228);
             this.LoopEndByteSearchCalculatingOffsetDescriptionControl.Name = "LoopEndByteSearchCalculatingOffsetDescriptionControl";
             this.LoopEndByteSearchCalculatingOffsetDescriptionControl.OffsetByteOrder = "Little Endian";
             this.LoopEndByteSearchCalculatingOffsetDescriptionControl.OffsetSize = "4";
             this.LoopEndByteSearchCalculatingOffsetDescriptionControl.OffsetValue = "";
-            this.LoopEndByteSearchCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(404, 91);
+            this.LoopEndByteSearchCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(452, 91);
             this.LoopEndByteSearchCalculatingOffsetDescriptionControl.TabIndex = 15;
             // 
             // LoopEndCalculatingOffsetDescriptionControl
             // 
             this.LoopEndCalculatingOffsetDescriptionControl.CalculationValue = "";
-            this.LoopEndCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(84, 78);
+            this.LoopEndCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(132, 82);
             this.LoopEndCalculatingOffsetDescriptionControl.Name = "LoopEndCalculatingOffsetDescriptionControl";
             this.LoopEndCalculatingOffsetDescriptionControl.OffsetByteOrder = "Little Endian";
             this.LoopEndCalculatingOffsetDescriptionControl.OffsetSize = "4";
             this.LoopEndCalculatingOffsetDescriptionControl.OffsetValue = "";
-            this.LoopEndCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(422, 52);
+            this.LoopEndCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(452, 52);
             this.LoopEndCalculatingOffsetDescriptionControl.TabIndex = 10;
             // 
             // LoopEndRiffCalculatingOffsetDescriptionControl
             // 
             this.LoopEndRiffCalculatingOffsetDescriptionControl.CalculationValue = "";
-            this.LoopEndRiffCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(99, 132);
+            this.LoopEndRiffCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(132, 140);
             this.LoopEndRiffCalculatingOffsetDescriptionControl.Name = "LoopEndRiffCalculatingOffsetDescriptionControl";
             this.LoopEndRiffCalculatingOffsetDescriptionControl.OffsetByteOrder = "Little Endian";
             this.LoopEndRiffCalculatingOffsetDescriptionControl.OffsetSize = "4";
             this.LoopEndRiffCalculatingOffsetDescriptionControl.OffsetValue = "";
-            this.LoopEndRiffCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(400, 81);
+            this.LoopEndRiffCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(452, 81);
             this.LoopEndRiffCalculatingOffsetDescriptionControl.TabIndex = 6;
             // 
             // LoopStartByteSearchCalculatingOffsetDescriptionControl
             // 
             this.LoopStartByteSearchCalculatingOffsetDescriptionControl.CalculationValue = "";
-            this.LoopStartByteSearchCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(98, 174);
+            this.LoopStartByteSearchCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(132, 188);
             this.LoopStartByteSearchCalculatingOffsetDescriptionControl.Name = "LoopStartByteSearchCalculatingOffsetDescriptionControl";
             this.LoopStartByteSearchCalculatingOffsetDescriptionControl.OffsetByteOrder = "Little Endian";
             this.LoopStartByteSearchCalculatingOffsetDescriptionControl.OffsetSize = "4";
             this.LoopStartByteSearchCalculatingOffsetDescriptionControl.OffsetValue = "";
-            this.LoopStartByteSearchCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(404, 91);
+            this.LoopStartByteSearchCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(452, 91);
             this.LoopStartByteSearchCalculatingOffsetDescriptionControl.TabIndex = 13;
             // 
             // LoopStartCalculatingOffsetDescriptionControl
             // 
             this.LoopStartCalculatingOffsetDescriptionControl.CalculationValue = "";
-            this.LoopStartCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(86, 38);
+            this.LoopStartCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(132, 42);
             this.LoopStartCalculatingOffsetDescriptionControl.Name = "LoopStartCalculatingOffsetDescriptionControl";
             this.LoopStartCalculatingOffsetDescriptionControl.OffsetByteOrder = "Little Endian";
             this.LoopStartCalculatingOffsetDescriptionControl.OffsetSize = "4";
             this.LoopStartCalculatingOffsetDescriptionControl.OffsetValue = "";
-            this.LoopStartCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(422, 52);
+            this.LoopStartCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(452, 52);
             this.LoopStartCalculatingOffsetDescriptionControl.TabIndex = 10;
             // 
             // LoopStartRiffCalculatingOffsetDescriptionControl
             // 
             this.LoopStartRiffCalculatingOffsetDescriptionControl.CalculationValue = "";
-            this.LoopStartRiffCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(102, 92);
+            this.LoopStartRiffCalculatingOffsetDescriptionControl.Location = new System.Drawing.Point(132, 100);
             this.LoopStartRiffCalculatingOffsetDescriptionControl.Name = "LoopStartRiffCalculatingOffsetDescriptionControl";
             this.LoopStartRiffCalculatingOffsetDescriptionControl.OffsetByteOrder = "Little Endian";
             this.LoopStartRiffCalculatingOffsetDescriptionControl.OffsetSize = "4";
             this.LoopStartRiffCalculatingOffsetDescriptionControl.OffsetValue = "";
-            this.LoopStartRiffCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(400, 81);
+            this.LoopStartRiffCalculatingOffsetDescriptionControl.Size = new System.Drawing.Size(452, 81);
             this.LoopStartRiffCalculatingOffsetDescriptionControl.TabIndex = 6;
             // 
             // PosFileCreatorForm

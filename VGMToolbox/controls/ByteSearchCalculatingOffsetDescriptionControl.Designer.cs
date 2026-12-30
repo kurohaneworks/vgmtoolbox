@@ -40,36 +40,36 @@
             // 
             // comboByteOrder
             // 
-            this.comboByteOrder.Location = new System.Drawing.Point(209, 48);
+            this.comboByteOrder.Location = new System.Drawing.Point(220, 48);
             // 
             // comboSize
             // 
-            this.comboSize.Location = new System.Drawing.Point(75, 48);
+            this.comboSize.Location = new System.Drawing.Point(82, 48);
             // 
             // tbOffset
             // 
-            this.tbOffset.Location = new System.Drawing.Point(42, 4);
+            this.tbOffset.Location = new System.Drawing.Point(46, 4);
             // 
             // lblByteOrder
             // 
-            this.lblByteOrder.Location = new System.Drawing.Point(128, 51);
+            this.lblByteOrder.Location = new System.Drawing.Point(130, 51);
             // 
             // lblSizeLabel
             // 
-            this.lblSizeLabel.Location = new System.Drawing.Point(3, 51);
+            this.lblSizeLabel.Location = new System.Drawing.Point(2, 51);
             // 
             // cbStringRelativeLocation
             // 
             this.cbStringRelativeLocation.FormattingEnabled = true;
-            this.cbStringRelativeLocation.Location = new System.Drawing.Point(169, 3);
+            this.cbStringRelativeLocation.Location = new System.Drawing.Point(182, 3);
             this.cbStringRelativeLocation.Name = "cbStringRelativeLocation";
-            this.cbStringRelativeLocation.Size = new System.Drawing.Size(64, 21);
+            this.cbStringRelativeLocation.Size = new System.Drawing.Size(80, 21);
             this.cbStringRelativeLocation.TabIndex = 28;
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(118, 7);
+            this.label2.Location = new System.Drawing.Point(124, 7);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(45, 13);
             this.label2.TabIndex = 27;
@@ -78,7 +78,7 @@
             // lblAtOffset
             // 
             this.lblAtOffset.AutoSize = true;
-            this.lblAtOffset.Location = new System.Drawing.Point(3, 7);
+            this.lblAtOffset.Location = new System.Drawing.Point(2, 7);
             this.lblAtOffset.Name = "lblAtOffset";
             this.lblAtOffset.Size = new System.Drawing.Size(33, 13);
             this.lblAtOffset.TabIndex = 29;
@@ -87,7 +87,7 @@
             // lblByteString
             // 
             this.lblByteString.AutoSize = true;
-            this.lblByteString.Location = new System.Drawing.Point(239, 7);
+            this.lblByteString.Location = new System.Drawing.Point(272, 7);
             this.lblByteString.Name = "lblByteString";
             this.lblByteString.Size = new System.Drawing.Size(50, 13);
             this.lblByteString.TabIndex = 30;
@@ -95,9 +95,9 @@
             // 
             // tbByteString
             // 
-            this.tbByteString.Location = new System.Drawing.Point(295, 3);
+            this.tbByteString.Location = new System.Drawing.Point(338, 3);
             this.tbByteString.Name = "tbByteString";
-            this.tbByteString.Size = new System.Drawing.Size(106, 20);
+            this.tbByteString.Size = new System.Drawing.Size(109, 20);
             this.tbByteString.TabIndex = 31;
             // 
             // cbTreatAsHex
@@ -113,7 +113,7 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(3, 72);
+            this.label1.Location = new System.Drawing.Point(2, 72);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(301, 13);
             this.label1.TabIndex = 34;
@@ -121,9 +121,9 @@
             // 
             // tbCalculation
             // 
-            this.tbCalculation.Location = new System.Drawing.Point(314, 69);
+            this.tbCalculation.Location = new System.Drawing.Point(354, 69);
             this.tbCalculation.Name = "tbCalculation";
-            this.tbCalculation.Size = new System.Drawing.Size(87, 20);
+            this.tbCalculation.Size = new System.Drawing.Size(93, 20);
             this.tbCalculation.TabIndex = 33;
             // 
             // ByteSearchCalculatingOffsetDescriptionControl
@@ -139,7 +139,7 @@
             this.Controls.Add(this.cbStringRelativeLocation);
             this.Controls.Add(this.label2);
             this.Name = "ByteSearchCalculatingOffsetDescriptionControl";
-            this.Size = new System.Drawing.Size(404, 92);
+            this.Size = new System.Drawing.Size(452, 92);
             this.Controls.SetChildIndex(this.comboByteOrder, 0);
             this.Controls.SetChildIndex(this.lblByteOrder, 0);
             this.Controls.SetChildIndex(this.comboSize, 0);

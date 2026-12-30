@@ -311,7 +311,7 @@
             // 
             // btnBrowseDsp
             // 
-            this.btnBrowseDsp.Location = new System.Drawing.Point(393, 97);
+            this.btnBrowseDsp.Location = new System.Drawing.Point(410, 97);
             this.btnBrowseDsp.Name = "btnBrowseDsp";
             this.btnBrowseDsp.Size = new System.Drawing.Size(25, 20);
             this.btnBrowseDsp.TabIndex = 13;
@@ -331,7 +331,7 @@
             // tbDspFile
             // 
             this.tbDspFile.AllowDrop = true;
-            this.tbDspFile.Location = new System.Drawing.Point(140, 97);
+            this.tbDspFile.Location = new System.Drawing.Point(156, 97);
             this.tbDspFile.Name = "tbDspFile";
             this.tbDspFile.Size = new System.Drawing.Size(247, 20);
             this.tbDspFile.TabIndex = 10;
@@ -349,7 +349,7 @@
             // 
             // tbOutputFolder
             // 
-            this.tbOutputFolder.Location = new System.Drawing.Point(140, 71);
+            this.tbOutputFolder.Location = new System.Drawing.Point(156, 71);
             this.tbOutputFolder.Name = "tbOutputFolder";
             this.tbOutputFolder.Size = new System.Drawing.Size(247, 20);
             this.tbOutputFolder.TabIndex = 8;
@@ -357,7 +357,7 @@
             // 
             // btnBrowseSource
             // 
-            this.btnBrowseSource.Location = new System.Drawing.Point(393, 45);
+            this.btnBrowseSource.Location = new System.Drawing.Point(410, 45);
             this.btnBrowseSource.Name = "btnBrowseSource";
             this.btnBrowseSource.Size = new System.Drawing.Size(25, 20);
             this.btnBrowseSource.TabIndex = 7;
@@ -367,7 +367,7 @@
             // 
             // btnBrowseDriver
             // 
-            this.btnBrowseDriver.Location = new System.Drawing.Point(393, 19);
+            this.btnBrowseDriver.Location = new System.Drawing.Point(410, 19);
             this.btnBrowseDriver.Name = "btnBrowseDriver";
             this.btnBrowseDriver.Size = new System.Drawing.Size(25, 20);
             this.btnBrowseDriver.TabIndex = 6;
@@ -396,7 +396,7 @@
             // tbSourcePath
             // 
             this.tbSourcePath.AllowDrop = true;
-            this.tbSourcePath.Location = new System.Drawing.Point(140, 45);
+            this.tbSourcePath.Location = new System.Drawing.Point(156, 45);
             this.tbSourcePath.Name = "tbSourcePath";
             this.tbSourcePath.Size = new System.Drawing.Size(247, 20);
             this.tbSourcePath.TabIndex = 1;
@@ -406,7 +406,7 @@
             // tbDriver
             // 
             this.tbDriver.AllowDrop = true;
-            this.tbDriver.Location = new System.Drawing.Point(140, 19);
+            this.tbDriver.Location = new System.Drawing.Point(156, 19);
             this.tbDriver.Name = "tbDriver";
             this.tbDriver.Size = new System.Drawing.Size(247, 20);
             this.tbDriver.TabIndex = 0;
@@ -416,7 +416,7 @@
             // tbCustomMapFile
             // 
             this.tbCustomMapFile.AllowDrop = true;
-            this.tbCustomMapFile.Location = new System.Drawing.Point(140, 123);
+            this.tbCustomMapFile.Location = new System.Drawing.Point(156, 123);
             this.tbCustomMapFile.Name = "tbCustomMapFile";
             this.tbCustomMapFile.Size = new System.Drawing.Size(247, 20);
             this.tbCustomMapFile.TabIndex = 14;
@@ -434,7 +434,7 @@
             // 
             // btnBrowseCustomMap
             // 
-            this.btnBrowseCustomMap.Location = new System.Drawing.Point(393, 123);
+            this.btnBrowseCustomMap.Location = new System.Drawing.Point(410, 123);
             this.btnBrowseCustomMap.Name = "btnBrowseCustomMap";
             this.btnBrowseCustomMap.Size = new System.Drawing.Size(25, 20);
             this.btnBrowseCustomMap.TabIndex = 16;

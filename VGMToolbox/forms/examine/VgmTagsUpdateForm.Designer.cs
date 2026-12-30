@@ -126,9 +126,9 @@
             // 
             // tbTitleJp
             // 
-            this.tbTitleJp.Location = new System.Drawing.Point(64, 39);
+            this.tbTitleJp.Location = new System.Drawing.Point(74, 39);
             this.tbTitleJp.Name = "tbTitleJp";
-            this.tbTitleJp.Size = new System.Drawing.Size(214, 20);
+            this.tbTitleJp.Size = new System.Drawing.Size(203, 20);
             this.tbTitleJp.TabIndex = 10;
             // 
             // lblTrackTitleEn
@@ -142,9 +142,9 @@
             // 
             // tbTitleEn
             // 
-            this.tbTitleEn.Location = new System.Drawing.Point(64, 13);
+            this.tbTitleEn.Location = new System.Drawing.Point(74, 13);
             this.tbTitleEn.Name = "tbTitleEn";
-            this.tbTitleEn.Size = new System.Drawing.Size(214, 20);
+            this.tbTitleEn.Size = new System.Drawing.Size(203, 20);
             this.tbTitleEn.TabIndex = 9;
             // 
             // grpSetTags
@@ -176,17 +176,17 @@
             // cbSystemJp
             // 
             this.cbSystemJp.FormattingEnabled = true;
-            this.cbSystemJp.Location = new System.Drawing.Point(75, 100);
+            this.cbSystemJp.Location = new System.Drawing.Point(90, 100);
             this.cbSystemJp.Name = "cbSystemJp";
-            this.cbSystemJp.Size = new System.Drawing.Size(202, 21);
+            this.cbSystemJp.Size = new System.Drawing.Size(187, 21);
             this.cbSystemJp.TabIndex = 4;
             // 
             // cbSystemEn
             // 
             this.cbSystemEn.FormattingEnabled = true;
-            this.cbSystemEn.Location = new System.Drawing.Point(75, 74);
+            this.cbSystemEn.Location = new System.Drawing.Point(90, 74);
             this.cbSystemEn.Name = "cbSystemEn";
-            this.cbSystemEn.Size = new System.Drawing.Size(202, 21);
+            this.cbSystemEn.Size = new System.Drawing.Size(187, 21);
             this.cbSystemEn.TabIndex = 3;
             // 
             // lblGameDate
@@ -200,22 +200,22 @@
             // 
             // tbGameDate
             // 
-            this.tbGameDate.Location = new System.Drawing.Point(63, 178);
+            this.tbGameDate.Location = new System.Drawing.Point(74, 178);
             this.tbGameDate.Name = "tbGameDate";
-            this.tbGameDate.Size = new System.Drawing.Size(67, 20);
+            this.tbGameDate.Size = new System.Drawing.Size(54, 20);
             this.tbGameDate.TabIndex = 7;
             // 
             // tbRipper
             // 
-            this.tbRipper.Location = new System.Drawing.Point(180, 178);
+            this.tbRipper.Location = new System.Drawing.Point(190, 178);
             this.tbRipper.Name = "tbRipper";
-            this.tbRipper.Size = new System.Drawing.Size(97, 20);
+            this.tbRipper.Size = new System.Drawing.Size(87, 20);
             this.tbRipper.TabIndex = 8;
             // 
             // lblRipper
             // 
             this.lblRipper.AutoSize = true;
-            this.lblRipper.Location = new System.Drawing.Point(136, 181);
+            this.lblRipper.Location = new System.Drawing.Point(138, 181);
             this.lblRipper.Name = "lblRipper";
             this.lblRipper.Size = new System.Drawing.Size(38, 13);
             this.lblRipper.TabIndex = 20;
@@ -232,9 +232,9 @@
             // 
             // tbArtistJp
             // 
-            this.tbArtistJp.Location = new System.Drawing.Point(63, 152);
+            this.tbArtistJp.Location = new System.Drawing.Point(90, 152);
             this.tbArtistJp.Name = "tbArtistJp";
-            this.tbArtistJp.Size = new System.Drawing.Size(214, 20);
+            this.tbArtistJp.Size = new System.Drawing.Size(187, 20);
             this.tbArtistJp.TabIndex = 6;
             // 
             // lblSystemJp
@@ -257,9 +257,9 @@
             // 
             // tbGameJp
             // 
-            this.tbGameJp.Location = new System.Drawing.Point(63, 45);
+            this.tbGameJp.Location = new System.Drawing.Point(90, 45);
             this.tbGameJp.Name = "tbGameJp";
-            this.tbGameJp.Size = new System.Drawing.Size(214, 20);
+            this.tbGameJp.Size = new System.Drawing.Size(187, 20);
             this.tbGameJp.TabIndex = 2;
             // 
             // lblSystemEn
@@ -282,9 +282,9 @@
             // 
             // tbArtistEn
             // 
-            this.tbArtistEn.Location = new System.Drawing.Point(63, 126);
+            this.tbArtistEn.Location = new System.Drawing.Point(90, 126);
             this.tbArtistEn.Name = "tbArtistEn";
-            this.tbArtistEn.Size = new System.Drawing.Size(214, 20);
+            this.tbArtistEn.Size = new System.Drawing.Size(187, 20);
             this.tbArtistEn.TabIndex = 5;
             // 
             // lblGameEn
@@ -298,9 +298,9 @@
             // 
             // tbGameEn
             // 
-            this.tbGameEn.Location = new System.Drawing.Point(63, 19);
+            this.tbGameEn.Location = new System.Drawing.Point(90, 19);
             this.tbGameEn.Name = "tbGameEn";
-            this.tbGameEn.Size = new System.Drawing.Size(214, 20);
+            this.tbGameEn.Size = new System.Drawing.Size(187, 20);
             this.tbGameEn.TabIndex = 1;
             // 
             // VgmTagsUpdateForm

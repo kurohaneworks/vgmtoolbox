@@ -132,7 +132,7 @@
             // cbDoTwoPass
             // 
             this.cbDoTwoPass.AutoSize = true;
-            this.cbDoTwoPass.Location = new System.Drawing.Point(25, 101);
+            this.cbDoTwoPass.Location = new System.Drawing.Point(25, 104);
             this.cbDoTwoPass.Name = "cbDoTwoPass";
             this.cbDoTwoPass.Size = new System.Drawing.Size(343, 30);
             this.cbDoTwoPass.TabIndex = 5;
@@ -157,7 +157,7 @@
             // 
             this.lblSilentBlocks.Location = new System.Drawing.Point(71, 66);
             this.lblSilentBlocks.Name = "lblSilentBlocks";
-            this.lblSilentBlocks.Size = new System.Drawing.Size(353, 46);
+            this.lblSilentBlocks.Size = new System.Drawing.Size(353, 30);
             this.lblSilentBlocks.TabIndex = 3;
             this.lblSilentBlocks.Text = "Number of Silent Frames to determine EOF (decrease this value if multiple tracks " +
                 "are extracted to a single file).";
