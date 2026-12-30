@@ -13,6 +13,12 @@ namespace VGMToolbox.plugin
     public abstract partial class AVgmtForm : Form
     //public partial class AVgmtForm : Form
     {
+        protected override void OnLoad(EventArgs e)
+        {
+            ActionButtonLayout.Apply(this, pnlButtons, btnCancel);
+            base.OnLoad(e);
+        }
+
         protected DateTime elapsedTimeStart;
         protected DateTime elapsedTimeEnd;
         protected TimeSpan elapsedTime;

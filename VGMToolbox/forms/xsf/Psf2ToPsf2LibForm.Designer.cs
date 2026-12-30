@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.checkBox1 = new System.Windows.Forms.CheckBox();
             this.grpSource = new System.Windows.Forms.GroupBox();
             this.btnSourceDirBrowse = new System.Windows.Forms.Button();
             this.tbSourceDirectory = new System.Windows.Forms.TextBox();
@@ -58,10 +57,8 @@
             // 
             // pnlButtons
             // 
-            this.pnlButtons.Controls.Add(this.checkBox1);
             this.pnlButtons.Location = new System.Drawing.Point(0, 318);
             this.pnlButtons.Size = new System.Drawing.Size(846, 20);
-            this.pnlButtons.Controls.SetChildIndex(this.checkBox1, 0);
             this.pnlButtons.Controls.SetChildIndex(this.btnCancel, 0);
             this.pnlButtons.Controls.SetChildIndex(this.btnDoTask, 0);
             // 
@@ -73,16 +70,6 @@
             // 
             this.btnDoTask.Location = new System.Drawing.Point(726, 0);
             this.btnDoTask.Click += new System.EventHandler(this.btnDoTask_Click);
-            // 
-            // checkBox1
-            // 
-            this.checkBox1.AutoSize = true;
-            this.checkBox1.Location = new System.Drawing.Point(710, 6);
-            this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(80, 17);
-            this.checkBox1.TabIndex = 2;
-            this.checkBox1.Text = "checkBox1";
-            this.checkBox1.UseVisualStyleBackColor = true;
             // 
             // grpSource
             // 
@@ -173,7 +160,6 @@
 
         #endregion
 
-        private System.Windows.Forms.CheckBox checkBox1;
         private System.Windows.Forms.GroupBox grpSource;
         private System.Windows.Forms.TextBox tbSourceDirectory;
         private System.Windows.Forms.Button btnSourceDirBrowse;
